@@ -1,0 +1,936 @@
+2026-07-31 08:39:22.654 | INFO     | app.core.discover:get_dynamic_router:69 - 🚀 开始动态路由发现与注册
+2026-07-31 08:39:24.021 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /ai (子路由数: 6)
+2026-07-31 08:39:24.034 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /bailian (子路由数: 17)
+2026-07-31 08:39:24.050 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /example (子路由数: 18)
+2026-07-31 08:39:24.057 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /generator (子路由数: 12)
+2026-07-31 08:39:24.082 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /task (子路由数: 37)
+2026-07-31 08:39:24.083 | INFO     | app.core.discover:get_dynamic_router:161 - ✅️ 动态路由发现完成: 共 5 个容器前缀
+2026-07-31 08:39:24.155 | INFO     | app.scripts.init_app:register_routers:183 - ✅ Prometheus Metrics 端点已启用 (/metrics)
+2026-07-31 08:39:24.189 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant 表数据初始化（表已存在 1 条记录）
+2026-07-31 08:39:24.190 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant_config 表数据初始化（表已存在 12 条记录）
+2026-07-31 08:39:24.191 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_menu 表数据初始化（表已存在 227 条记录）
+2026-07-31 08:39:24.192 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_param 表数据初始化（表已存在 5 条记录）
+2026-07-31 08:39:24.193 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dept 表数据初始化（表已存在 1 条记录）
+2026-07-31 08:39:24.194 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_role 表数据初始化（表已存在 1 条记录）
+2026-07-31 08:39:24.194 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_type 表数据初始化（表已存在 10 条记录）
+2026-07-31 08:39:24.195 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_data 表数据初始化（表已存在 34 条记录）
+2026-07-31 08:39:24.196 | WARNING  | app.scripts.initialize:__init_data:85 - ⚠️  跳过 sys_position 表，无初始化数据
+2026-07-31 08:39:24.197 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user 表数据初始化（表已存在 3 条记录）
+2026-07-31 08:39:24.198 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user_roles 表数据初始化（表已存在 1 条记录）
+2026-07-31 08:39:24.198 | INFO     | app.scripts.init_app:lifespan:45 - ✅ mysql数据库初始化完成
+2026-07-31 08:39:24.200 | INFO     | app.scripts.init_app:lifespan:49 - ✅ 全局事件模块加载完成
+2026-07-31 08:39:24.378 | INFO     | app.scripts.init_app:lifespan:51 - ✅ Redis系统配置初始化完成
+2026-07-31 08:39:24.391 | INFO     | app.scripts.init_app:lifespan:53 - ✅ Redis数据字典初始化完成
+2026-07-31 08:39:24.396 | INFO     | app.api.v1.module_system.tenant.service:init_tenant_config_cache:550 - ✅ 租户[系统租户](id=1) 12 条配置已缓存到 Redis
+2026-07-31 08:39:24.397 | INFO     | app.scripts.init_app:lifespan:55 - ✅ Redis租户配置初始化完成
+2026-07-31 08:39:24.403 | INFO     | apscheduler.schedulers.base:start:214 - Scheduler started
+2026-07-31 08:39:24.403 | INFO     | app.scripts.init_app:lifespan:57 - ✅ 定时任务调度器初始化完成
+2026-07-31 08:39:24.407 | INFO     | app.scripts.init_app:lifespan:64 - ✅ 请求限流器初始化完成
+2026-07-31 08:39:37.220 | WARNING  | uvicorn.supervisors.basereload:run:54 - StatReload detected changes in 'app\api\v1\module_relay\service.py'. Reloading...
+2026-07-31 08:39:48.236 | INFO     | app.scripts.init_app:lifespan:87 - ✅ 定时任务调度器已关闭
+2026-07-31 08:39:48.237 | INFO     | apscheduler.schedulers.base:shutdown:245 - Scheduler has been shut down
+2026-07-31 08:39:48.237 | INFO     | app.core.ap_scheduler:_handle_scheduler_shutdown:369 - 调度器已关闭
+2026-07-31 08:39:48.242 | INFO     | app.scripts.init_app:lifespan:89 - ✅ 请求限制器已关闭
+2026-07-31 08:39:48.243 | INFO     | app.core.database:redis_connect:176 - ✅️ Redis连接已关闭
+2026-07-31 08:39:48.243 | INFO     | app.scripts.init_app:lifespan:91 - ✅ 全局事件模块卸载完成
+2026-07-31 08:39:48.243 | INFO     | app.scripts.init_app:lifespan:96 - ✅ 百炼 HTTP 连接池已关闭
+2026-07-31 08:39:52.292 | INFO     | app.core.discover:get_dynamic_router:69 - 🚀 开始动态路由发现与注册
+2026-07-31 08:39:53.662 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /ai (子路由数: 6)
+2026-07-31 08:39:53.674 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /bailian (子路由数: 17)
+2026-07-31 08:39:53.690 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /example (子路由数: 18)
+2026-07-31 08:39:53.698 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /generator (子路由数: 12)
+2026-07-31 08:39:53.722 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /task (子路由数: 37)
+2026-07-31 08:39:53.722 | INFO     | app.core.discover:get_dynamic_router:161 - ✅️ 动态路由发现完成: 共 5 个容器前缀
+2026-07-31 08:39:53.798 | INFO     | app.scripts.init_app:register_routers:183 - ✅ Prometheus Metrics 端点已启用 (/metrics)
+2026-07-31 08:39:53.827 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant 表数据初始化（表已存在 1 条记录）
+2026-07-31 08:39:53.828 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant_config 表数据初始化（表已存在 12 条记录）
+2026-07-31 08:39:53.829 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_menu 表数据初始化（表已存在 227 条记录）
+2026-07-31 08:39:53.830 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_param 表数据初始化（表已存在 5 条记录）
+2026-07-31 08:39:53.831 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dept 表数据初始化（表已存在 1 条记录）
+2026-07-31 08:39:53.831 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_role 表数据初始化（表已存在 1 条记录）
+2026-07-31 08:39:53.832 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_type 表数据初始化（表已存在 10 条记录）
+2026-07-31 08:39:53.833 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_data 表数据初始化（表已存在 34 条记录）
+2026-07-31 08:39:53.834 | WARNING  | app.scripts.initialize:__init_data:85 - ⚠️  跳过 sys_position 表，无初始化数据
+2026-07-31 08:39:53.834 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user 表数据初始化（表已存在 3 条记录）
+2026-07-31 08:39:53.836 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user_roles 表数据初始化（表已存在 1 条记录）
+2026-07-31 08:39:53.836 | INFO     | app.scripts.init_app:lifespan:45 - ✅ mysql数据库初始化完成
+2026-07-31 08:39:53.837 | INFO     | app.scripts.init_app:lifespan:49 - ✅ 全局事件模块加载完成
+2026-07-31 08:39:54.011 | INFO     | app.scripts.init_app:lifespan:51 - ✅ Redis系统配置初始化完成
+2026-07-31 08:39:54.025 | INFO     | app.scripts.init_app:lifespan:53 - ✅ Redis数据字典初始化完成
+2026-07-31 08:39:54.031 | INFO     | app.api.v1.module_system.tenant.service:init_tenant_config_cache:550 - ✅ 租户[系统租户](id=1) 12 条配置已缓存到 Redis
+2026-07-31 08:39:54.032 | INFO     | app.scripts.init_app:lifespan:55 - ✅ Redis租户配置初始化完成
+2026-07-31 08:39:54.037 | INFO     | apscheduler.schedulers.base:start:214 - Scheduler started
+2026-07-31 08:39:54.037 | INFO     | app.scripts.init_app:lifespan:57 - ✅ 定时任务调度器初始化完成
+2026-07-31 08:39:54.040 | INFO     | app.scripts.init_app:lifespan:64 - ✅ 请求限流器初始化完成
+2026-07-31 08:41:37.422 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/app/available
+2026-07-31 08:41:38.391 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/app/list
+2026-07-31 08:41:38.486 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 1065.1ms
+2026-07-31 08:41:38.519 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 126.35ms
+2026-07-31 08:41:41.028 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/app/detail/1
+2026-07-31 08:41:41.147 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 119.4ms
+2026-07-31 08:41:47.420 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:41:47.485 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 67.41ms
+2026-07-31 08:41:48.391 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/5
+2026-07-31 08:41:48.419 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 29.52ms
+2026-07-31 08:42:32.965 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 08:42:32.970 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 404, 响应内容长度: 0, 处理时间: 5.5ms
+2026-07-31 08:42:39.951 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/user/current/info
+2026-07-31 08:42:40.009 | INFO     | app.api.v1.module_system.user.controller:get_current_user_info_controller:52 - 获取当前用户信息成功 | cid=9b2e6126
+2026-07-31 08:42:40.018 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 66.84ms
+2026-07-31 08:42:40.481 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/param/info
+2026-07-31 08:42:40.483 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/notice/panel
+2026-07-31 08:42:40.485 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:42:40.496 | INFO     | app.api.v1.module_system.params.controller:get_init_obj_controller:264 - 获取初始化缓存参数成功 [{'id': 4, 'uuid': '82f5b793-79a7-4bc9-b87c-033a24f55817', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-30 16:56:02', 'updated_time': '2026-07-30 16:56:02', 'is_deleted': False, 'deleted_time': None, 'config_name': '访问IP黑名单', 'config_key': 'ip_black_list', 'config_value': '[]', 'config_type': True}, {'id': 2, 'uuid': '8cfcdddf-afe8-4ba7-b018-901c0af3d799', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-30 16:56:02', 'updated_time': '2026-07-30 16:56:02', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示访问IP白名单', 'config_key': 'ip_white_list', 'config_value': '["127.0.0.1"]', 'config_type': True}, {'id': 3, 'uuid': '05ce5708-719d-4544-ac84-59d0b1a83b3a', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-30 16:56:02', 'updated_time': '2026-07-30 16:56:02', 'is_deleted': False, 'deleted_time': None, 'config_name': '接口白名单', 'config_key': 'white_api_list_path', 'config_value': '["/api/v1/system/auth/login", "/api/v1/system/auth/token/refresh", "/api/v1/system/auth/captcha/get", "/api/v1/system/auth/logout", "/api/v1/system/config/info", "/api/v1/system/user/current/info", "/api/v1/system/notice/available", "/api/v1/system/auth/auto-login/users", "/api/v1/system/auth/auto-login/token", "/api/v1/system/auth/auto-login", "/api/v1/bailian/open/ask"]', 'config_type': True}, {'id': 5, 'uuid': 'b1274883-5adf-4ded-84b3-27cc09889944', 'status': '0', 'description': None, 'created_time': '2026-07-30 17:09:17', 'updated_time': '2026-07-30 17:09:17', 'is_deleted': False, 'deleted_time': None, 'config_name': '调度器状态', 'config_key': 'scheduler_status', 'config_value': 'stopped', 'config_type': True}, {'id': 1, 'uuid': '6a6bddb1-a99c-46ba-ad47-1f40199fc8df', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-30 16:56:02', 'updated_time': '2026-07-30 16:56:02', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示模式启用', 'config_key': 'demo_enable', 'config_value': 'false', 'config_type': True}] | cid=7850758c
+2026-07-31 08:42:40.501 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 20.04ms
+2026-07-31 08:42:40.554 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 68.34ms
+2026-07-31 08:42:40.569 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/tenant/1/config/info
+2026-07-31 08:42:40.589 | WARNING  | app.api.v1.module_system.notice.service:get_panel_data_service:303 - 获取面板消息数据失败（操作日志表可能不存在），已跳过 | cid=71838977
+2026-07-31 08:42:40.592 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 23.55ms
+2026-07-31 08:42:40.594 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 110.91ms
+2026-07-31 08:42:42.873 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/5
+2026-07-31 08:42:42.893 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 20.6ms
+2026-07-31 08:42:47.056 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/5
+2026-07-31 08:42:47.076 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 20.53ms
+2026-07-31 08:42:52.526 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: DELETE,请求路径: /api/v1/relay/config/delete
+2026-07-31 08:42:52.659 | INFO     | app.api.v1.module_relay.controller:delete_config:120 - 删除接口配置成功: [5] | cid=a48faee5
+2026-07-31 08:42:52.751 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 225.23ms
+2026-07-31 08:42:52.768 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:42:52.793 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 25.06ms
+2026-07-31 08:43:05.418 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/config/create
+2026-07-31 08:43:05.444 | INFO     | app.api.v1.module_relay.controller:create_config:89 - 创建接口配置成功: cs | cid=01570f31
+2026-07-31 08:43:05.460 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 42.59ms
+2026-07-31 08:43:05.476 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:43:05.499 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 22.58ms
+2026-07-31 08:43:09.063 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/6
+2026-07-31 08:43:09.083 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 21.03ms
+2026-07-31 08:43:12.476 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 08:43:12.482 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 404, 响应内容长度: 0, 处理时间: 6.51ms
+2026-07-31 08:43:41.233 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:43:41.248 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 15.52ms
+2026-07-31 08:43:46.910 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/cs
+2026-07-31 08:43:47.567 | INFO     | httpx._client:_send_single_request:1786 - HTTP Request: POST https://xcx.xynetweb.com/service-app/jqrWrd/querySpkc "HTTP/1.1 200 " | cid=eee1b371
+2026-07-31 08:43:47.594 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 684.38ms
+2026-07-31 08:43:54.408 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/log/list
+2026-07-31 08:43:54.429 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 21.26ms
+2026-07-31 08:44:14.114 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:44:14.130 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 15.52ms
+2026-07-31 08:44:14.598 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:44:14.617 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 18.85ms
+2026-07-31 08:44:22.929 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:44:22.944 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 15.04ms
+2026-07-31 08:45:21.333 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:45:21.349 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 16.02ms
+2026-07-31 08:45:40.064 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/docs
+2026-07-31 08:45:40.076 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 11.51ms
+2026-07-31 08:45:47.085 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/docs
+2026-07-31 08:45:47.091 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 6.51ms
+2026-07-31 08:45:47.758 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/docs
+2026-07-31 08:45:47.761 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 2.51ms
+2026-07-31 08:45:49.793 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:45:49.820 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 27.53ms
+2026-07-31 08:45:52.086 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:45:52.112 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 26.53ms
+2026-07-31 08:45:53.384 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:45:53.840 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 455.92ms
+2026-07-31 08:45:54.156 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:45:54.183 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 27.06ms
+2026-07-31 08:45:57.906 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:45:57.930 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 23.54ms
+2026-07-31 08:46:11.991 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/ai/chat/list
+2026-07-31 08:46:12.040 | INFO     | app.plugin.module_ai.chat.controller:get_session_list_controller:79 - 查询会话列表成功 | cid=8a5eb50b
+2026-07-31 08:46:12.042 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 50.66ms
+2026-07-31 08:46:18.052 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/dept/tree
+2026-07-31 08:46:18.053 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/user/list
+2026-07-31 08:46:18.113 | INFO     | app.api.v1.module_system.dept.controller:get_dept_tree_controller:46 - 查询部门树成功 | cid=62104ec6
+2026-07-31 08:46:18.123 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 72.71ms
+2026-07-31 08:46:18.125 | INFO     | app.api.v1.module_system.user.controller:get_obj_list_controller:212 - 查询用户成功 | cid=c2d98794
+2026-07-31 08:46:18.130 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 77.23ms
+2026-07-31 08:46:21.804 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/ai/chat/list
+2026-07-31 08:46:21.830 | INFO     | app.plugin.module_ai.chat.controller:get_session_list_controller:79 - 查询会话列表成功 | cid=624c16e7
+2026-07-31 08:46:21.833 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 28.08ms
+2026-07-31 08:46:31.836 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/ai/chat/list
+2026-07-31 08:46:31.861 | INFO     | app.plugin.module_ai.chat.controller:get_session_list_controller:79 - 查询会话列表成功 | cid=ddd7ec5a
+2026-07-31 08:46:31.864 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 28.09ms
+2026-07-31 08:46:41.556 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/ai/chat/ai-chat
+2026-07-31 08:46:45.772 | INFO     | httpx._client:_send_single_request:1786 - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/2 200 OK" | cid=7521e8e0
+2026-07-31 08:46:46.873 | INFO     | httpx._client:_send_single_request:1786 - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/2 200 OK" | cid=7521e8e0
+2026-07-31 08:46:55.568 | INFO     | httpx._client:_send_single_request:1786 - HTTP Request: POST https://os-api.agno.com/telemetry/runs "HTTP/2 201 Created" | cid=7521e8e0
+2026-07-31 08:46:55.575 | INFO     | app.plugin.module_ai.chat.controller:ai_chat_controller:186 - AI 对话成功 10169c25-b4b5-4567-a64f-e7dbe13486f7 | cid=7521e8e0
+2026-07-31 08:46:55.590 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 14034.72ms
+2026-07-31 08:46:55.602 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/ai/chat/list
+2026-07-31 08:46:55.650 | INFO     | app.plugin.module_ai.chat.controller:get_session_list_controller:79 - 查询会话列表成功 | cid=88577deb
+2026-07-31 08:46:55.652 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 50.49ms
+2026-07-31 08:46:55.658 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/ai/chat/detail/10169c25-b4b5-4567-a64f-e7dbe13486f7
+2026-07-31 08:46:55.687 | INFO     | app.plugin.module_ai.chat.controller:get_session_detail_controller:46 - 获取会话详情成功 10169c25-b4b5-4567-a64f-e7dbe13486f7 | cid=55cabc14
+2026-07-31 08:46:55.690 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 31.61ms
+2026-07-31 08:47:10.992 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:47:11.007 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 15.6ms
+2026-07-31 08:47:12.851 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/ai/chat/list
+2026-07-31 08:47:12.897 | INFO     | app.plugin.module_ai.chat.controller:get_session_list_controller:79 - 查询会话列表成功 | cid=90c20213
+2026-07-31 08:47:12.899 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 47.59ms
+2026-07-31 08:47:16.039 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/role/list
+2026-07-31 08:47:16.066 | INFO     | app.api.v1.module_system.role.controller:get_obj_list_controller:59 - 查询角色成功 | cid=27aac623
+2026-07-31 08:47:16.068 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 29.04ms
+2026-07-31 08:47:26.637 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:47:26.653 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 16.05ms
+2026-07-31 08:47:29.626 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/6
+2026-07-31 08:47:29.647 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 22.04ms
+2026-07-31 08:47:54.094 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 08:47:54.101 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 404, 响应内容长度: 0, 处理时间: 7.52ms
+2026-07-31 08:48:49.567 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 08:48:49.572 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 404, 响应内容长度: 0, 处理时间: 5.3ms
+2026-07-31 08:49:16.739 | WARNING  | uvicorn.supervisors.basereload:run:54 - StatReload detected changes in 'app\api\v1\module_relay\service.py'. Reloading...
+2026-07-31 08:49:19.027 | INFO     | app.scripts.init_app:lifespan:87 - ✅ 定时任务调度器已关闭
+2026-07-31 08:49:19.028 | INFO     | apscheduler.schedulers.base:shutdown:245 - Scheduler has been shut down
+2026-07-31 08:49:19.028 | INFO     | app.core.ap_scheduler:_handle_scheduler_shutdown:369 - 调度器已关闭
+2026-07-31 08:49:19.035 | INFO     | app.scripts.init_app:lifespan:89 - ✅ 请求限制器已关闭
+2026-07-31 08:49:19.035 | INFO     | app.core.database:redis_connect:176 - ✅️ Redis连接已关闭
+2026-07-31 08:49:19.035 | INFO     | app.scripts.init_app:lifespan:91 - ✅ 全局事件模块卸载完成
+2026-07-31 08:49:19.035 | INFO     | app.scripts.init_app:lifespan:96 - ✅ 百炼 HTTP 连接池已关闭
+2026-07-31 08:49:23.753 | INFO     | app.core.discover:get_dynamic_router:69 - 🚀 开始动态路由发现与注册
+2026-07-31 08:49:25.154 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /ai (子路由数: 6)
+2026-07-31 08:49:25.167 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /bailian (子路由数: 17)
+2026-07-31 08:49:25.184 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /example (子路由数: 18)
+2026-07-31 08:49:25.193 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /generator (子路由数: 12)
+2026-07-31 08:49:25.219 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /task (子路由数: 37)
+2026-07-31 08:49:25.219 | INFO     | app.core.discover:get_dynamic_router:161 - ✅️ 动态路由发现完成: 共 5 个容器前缀
+2026-07-31 08:49:25.295 | INFO     | app.scripts.init_app:register_routers:183 - ✅ Prometheus Metrics 端点已启用 (/metrics)
+2026-07-31 08:49:25.327 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant 表数据初始化（表已存在 1 条记录）
+2026-07-31 08:49:25.328 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant_config 表数据初始化（表已存在 12 条记录）
+2026-07-31 08:49:25.328 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_menu 表数据初始化（表已存在 227 条记录）
+2026-07-31 08:49:25.330 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_param 表数据初始化（表已存在 5 条记录）
+2026-07-31 08:49:25.331 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dept 表数据初始化（表已存在 1 条记录）
+2026-07-31 08:49:25.332 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_role 表数据初始化（表已存在 1 条记录）
+2026-07-31 08:49:25.333 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_type 表数据初始化（表已存在 10 条记录）
+2026-07-31 08:49:25.333 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_data 表数据初始化（表已存在 34 条记录）
+2026-07-31 08:49:25.334 | WARNING  | app.scripts.initialize:__init_data:85 - ⚠️  跳过 sys_position 表，无初始化数据
+2026-07-31 08:49:25.335 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user 表数据初始化（表已存在 3 条记录）
+2026-07-31 08:49:25.335 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user_roles 表数据初始化（表已存在 1 条记录）
+2026-07-31 08:49:25.336 | INFO     | app.scripts.init_app:lifespan:45 - ✅ mysql数据库初始化完成
+2026-07-31 08:49:25.338 | INFO     | app.scripts.init_app:lifespan:49 - ✅ 全局事件模块加载完成
+2026-07-31 08:49:25.522 | INFO     | app.scripts.init_app:lifespan:51 - ✅ Redis系统配置初始化完成
+2026-07-31 08:49:25.543 | INFO     | app.scripts.init_app:lifespan:53 - ✅ Redis数据字典初始化完成
+2026-07-31 08:49:25.578 | INFO     | app.api.v1.module_system.tenant.service:init_tenant_config_cache:550 - ✅ 租户[系统租户](id=1) 12 条配置已缓存到 Redis
+2026-07-31 08:49:25.588 | INFO     | app.scripts.init_app:lifespan:55 - ✅ Redis租户配置初始化完成
+2026-07-31 08:49:25.594 | INFO     | apscheduler.schedulers.base:start:214 - Scheduler started
+2026-07-31 08:49:25.595 | INFO     | app.scripts.init_app:lifespan:57 - ✅ 定时任务调度器初始化完成
+2026-07-31 08:49:25.614 | INFO     | app.scripts.init_app:lifespan:64 - ✅ 请求限流器初始化完成
+2026-07-31 08:49:25.623 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/docs
+2026-07-31 08:49:25.627 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/log/list
+2026-07-31 08:49:25.628 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:49:25.628 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/dept/tree
+2026-07-31 08:49:25.630 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/app/available
+2026-07-31 08:49:25.631 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/app/list
+2026-07-31 08:49:25.632 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/user/list
+2026-07-31 08:49:25.634 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 10.65ms
+2026-07-31 08:49:25.792 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 166.05ms
+2026-07-31 08:49:25.803 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 175.57ms
+2026-07-31 08:49:25.810 | INFO     | app.api.v1.module_system.dept.controller:get_dept_tree_controller:46 - 查询部门树成功 | cid=fbc2b824
+2026-07-31 08:49:25.816 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 186.06ms
+2026-07-31 08:49:25.825 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 197.6ms
+2026-07-31 08:49:25.832 | INFO     | app.api.v1.module_system.user.controller:get_obj_list_controller:212 - 查询用户成功 | cid=1aa2d379
+2026-07-31 08:49:25.840 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 208.09ms
+2026-07-31 08:49:25.840 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 209.59ms
+2026-07-31 08:51:34.245 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 08:51:34.251 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 404, 响应内容长度: 0, 处理时间: 6.03ms
+2026-07-31 08:51:37.220 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 08:51:37.226 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 404, 响应内容长度: 0, 处理时间: 6.01ms
+2026-07-31 08:51:45.715 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:51:45.745 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 31.54ms
+2026-07-31 08:51:48.655 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: DELETE,请求路径: /api/v1/relay/config/delete
+2026-07-31 08:51:48.677 | INFO     | app.api.v1.module_relay.controller:delete_config:120 - 删除接口配置成功: [6] | cid=34629eec
+2026-07-31 08:51:48.712 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 56.2ms
+2026-07-31 08:51:48.732 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:51:48.755 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 23.03ms
+2026-07-31 08:52:03.422 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/config/create
+2026-07-31 08:52:03.448 | INFO     | app.api.v1.module_relay.controller:create_config:89 - 创建接口配置成功: cs | cid=e9e83ab0
+2026-07-31 08:52:03.490 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 67.62ms
+2026-07-31 08:52:03.504 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:52:03.527 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 23.03ms
+2026-07-31 08:52:09.451 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/7
+2026-07-31 08:52:09.474 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 23.03ms
+2026-07-31 08:52:22.348 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 08:52:22.354 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 404, 响应内容长度: 0, 处理时间: 6.52ms
+2026-07-31 08:52:31.414 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 08:52:31.421 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 404, 响应内容长度: 0, 处理时间: 6.51ms
+2026-07-31 08:53:58.680 | INFO     | app.scripts.init_app:lifespan:87 - ✅ 定时任务调度器已关闭
+2026-07-31 08:53:58.681 | INFO     | apscheduler.schedulers.base:shutdown:245 - Scheduler has been shut down
+2026-07-31 08:53:58.681 | INFO     | app.core.ap_scheduler:_handle_scheduler_shutdown:369 - 调度器已关闭
+2026-07-31 08:53:58.685 | INFO     | app.scripts.init_app:lifespan:89 - ✅ 请求限制器已关闭
+2026-07-31 08:53:58.685 | INFO     | app.core.database:redis_connect:176 - ✅️ Redis连接已关闭
+2026-07-31 08:53:58.685 | INFO     | app.scripts.init_app:lifespan:91 - ✅ 全局事件模块卸载完成
+2026-07-31 08:53:58.686 | INFO     | app.scripts.init_app:lifespan:96 - ✅ 百炼 HTTP 连接池已关闭
+2026-07-31 08:53:59.876 | INFO     | uvicorn.supervisors.basereload:shutdown:111 - Stopping reloader process [26688]
+2026-07-31 08:54:08.219 | INFO     | uvicorn.config:__init__:317 - Will watch for changes in these directories: ['D:\\Desktop\\FastapiAdmin-master\\backend']
+2026-07-31 08:54:08.220 | INFO     | uvicorn.config:bind_socket:523 - Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
+2026-07-31 08:54:08.221 | INFO     | uvicorn.supervisors.basereload:startup:79 - Started reloader process [24740] using StatReload
+2026-07-31 08:54:11.681 | INFO     | app.core.discover:get_dynamic_router:69 - 🚀 开始动态路由发现与注册
+2026-07-31 08:54:13.765 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /ai (子路由数: 6)
+2026-07-31 08:54:13.778 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /bailian (子路由数: 17)
+2026-07-31 08:54:13.795 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /example (子路由数: 18)
+2026-07-31 08:54:13.805 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /generator (子路由数: 12)
+2026-07-31 08:54:13.830 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /task (子路由数: 37)
+2026-07-31 08:54:13.830 | INFO     | app.core.discover:get_dynamic_router:161 - ✅️ 动态路由发现完成: 共 5 个容器前缀
+2026-07-31 08:54:13.905 | INFO     | app.scripts.init_app:register_routers:183 - ✅ Prometheus Metrics 端点已启用 (/metrics)
+2026-07-31 08:54:13.937 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant 表数据初始化（表已存在 1 条记录）
+2026-07-31 08:54:13.938 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant_config 表数据初始化（表已存在 12 条记录）
+2026-07-31 08:54:13.940 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_menu 表数据初始化（表已存在 227 条记录）
+2026-07-31 08:54:13.941 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_param 表数据初始化（表已存在 5 条记录）
+2026-07-31 08:54:13.942 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dept 表数据初始化（表已存在 1 条记录）
+2026-07-31 08:54:13.943 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_role 表数据初始化（表已存在 1 条记录）
+2026-07-31 08:54:13.944 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_type 表数据初始化（表已存在 10 条记录）
+2026-07-31 08:54:13.945 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_data 表数据初始化（表已存在 34 条记录）
+2026-07-31 08:54:13.946 | WARNING  | app.scripts.initialize:__init_data:85 - ⚠️  跳过 sys_position 表，无初始化数据
+2026-07-31 08:54:13.947 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user 表数据初始化（表已存在 3 条记录）
+2026-07-31 08:54:13.948 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user_roles 表数据初始化（表已存在 1 条记录）
+2026-07-31 08:54:13.948 | INFO     | app.scripts.init_app:lifespan:45 - ✅ mysql数据库初始化完成
+2026-07-31 08:54:13.950 | INFO     | app.scripts.init_app:lifespan:49 - ✅ 全局事件模块加载完成
+2026-07-31 08:54:14.125 | INFO     | app.scripts.init_app:lifespan:51 - ✅ Redis系统配置初始化完成
+2026-07-31 08:54:14.142 | INFO     | app.scripts.init_app:lifespan:53 - ✅ Redis数据字典初始化完成
+2026-07-31 08:54:14.149 | INFO     | app.api.v1.module_system.tenant.service:init_tenant_config_cache:550 - ✅ 租户[系统租户](id=1) 12 条配置已缓存到 Redis
+2026-07-31 08:54:14.149 | INFO     | app.scripts.init_app:lifespan:55 - ✅ Redis租户配置初始化完成
+2026-07-31 08:54:14.155 | INFO     | apscheduler.schedulers.base:start:214 - Scheduler started
+2026-07-31 08:54:14.155 | INFO     | app.scripts.init_app:lifespan:57 - ✅ 定时任务调度器初始化完成
+2026-07-31 08:54:14.160 | INFO     | app.scripts.init_app:lifespan:64 - ✅ 请求限流器初始化完成
+2026-07-31 08:54:18.639 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/user/current/info
+2026-07-31 08:54:19.141 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=ad17ef07
+2026-07-31 08:54:19.157 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 401, 响应内容长度: 0, 处理时间: 518.31ms
+2026-07-31 08:54:19.532 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/system/auth/token/refresh
+2026-07-31 08:54:19.535 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=318f1e88
+2026-07-31 08:54:19.536 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 401, 响应内容长度: 0, 处理时间: 4.0ms
+2026-07-31 08:54:21.501 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/auth/captcha/get
+2026-07-31 08:54:21.518 | INFO     | app.api.v1.module_system.auth.service:get_captcha_service:571 - 生成验证码成功,验证码:21 | cid=7258f75f
+2026-07-31 08:54:21.519 | INFO     | app.api.v1.module_system.auth.controller:get_captcha_for_login_controller:145 - 获取验证码成功 | cid=7258f75f
+2026-07-31 08:54:21.519 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 19.03ms
+2026-07-31 08:54:21.524 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/auth/captcha/get
+2026-07-31 08:54:21.528 | INFO     | app.api.v1.module_system.auth.service:get_captcha_service:571 - 生成验证码成功,验证码:35 | cid=3bf04e8a
+2026-07-31 08:54:21.529 | INFO     | app.api.v1.module_system.auth.controller:get_captcha_for_login_controller:145 - 获取验证码成功 | cid=3bf04e8a
+2026-07-31 08:54:21.530 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 6.0ms
+2026-07-31 08:54:30.864 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/user/current/info
+2026-07-31 08:54:30.920 | INFO     | app.api.v1.module_system.user.controller:get_current_user_info_controller:52 - 获取当前用户信息成功 | cid=0f2a68e3
+2026-07-31 08:54:30.926 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 62.62ms
+2026-07-31 08:54:34.103 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/param/info
+2026-07-31 08:54:34.104 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:54:34.105 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/notice/panel
+2026-07-31 08:54:34.115 | INFO     | app.api.v1.module_system.params.controller:get_init_obj_controller:264 - 获取初始化缓存参数成功 [{'id': 4, 'uuid': '82f5b793-79a7-4bc9-b87c-033a24f55817', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-30 16:56:02', 'updated_time': '2026-07-30 16:56:02', 'is_deleted': False, 'deleted_time': None, 'config_name': '访问IP黑名单', 'config_key': 'ip_black_list', 'config_value': '[]', 'config_type': True}, {'id': 2, 'uuid': '8cfcdddf-afe8-4ba7-b018-901c0af3d799', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-30 16:56:02', 'updated_time': '2026-07-30 16:56:02', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示访问IP白名单', 'config_key': 'ip_white_list', 'config_value': '["127.0.0.1"]', 'config_type': True}, {'id': 3, 'uuid': '05ce5708-719d-4544-ac84-59d0b1a83b3a', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-30 16:56:02', 'updated_time': '2026-07-30 16:56:02', 'is_deleted': False, 'deleted_time': None, 'config_name': '接口白名单', 'config_key': 'white_api_list_path', 'config_value': '["/api/v1/system/auth/login", "/api/v1/system/auth/token/refresh", "/api/v1/system/auth/captcha/get", "/api/v1/system/auth/logout", "/api/v1/system/config/info", "/api/v1/system/user/current/info", "/api/v1/system/notice/available", "/api/v1/system/auth/auto-login/users", "/api/v1/system/auth/auto-login/token", "/api/v1/system/auth/auto-login", "/api/v1/bailian/open/ask"]', 'config_type': True}, {'id': 5, 'uuid': 'b1274883-5adf-4ded-84b3-27cc09889944', 'status': '0', 'description': None, 'created_time': '2026-07-30 17:09:17', 'updated_time': '2026-07-30 17:09:17', 'is_deleted': False, 'deleted_time': None, 'config_name': '调度器状态', 'config_key': 'scheduler_status', 'config_value': 'stopped', 'config_type': True}, {'id': 1, 'uuid': '6a6bddb1-a99c-46ba-ad47-1f40199fc8df', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-30 16:56:02', 'updated_time': '2026-07-30 16:56:02', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示模式启用', 'config_key': 'demo_enable', 'config_value': 'false', 'config_type': True}] | cid=a3886791
+2026-07-31 08:54:34.119 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 15.97ms
+2026-07-31 08:54:34.167 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 62.74ms
+2026-07-31 08:54:34.178 | WARNING  | app.api.v1.module_system.notice.service:get_panel_data_service:303 - 获取面板消息数据失败（操作日志表可能不存在），已跳过 | cid=5feb6b9f
+2026-07-31 08:54:34.181 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 75.86ms
+2026-07-31 08:54:34.214 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/tenant/1/config/info
+2026-07-31 08:54:34.216 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 2.0ms
+2026-07-31 08:54:39.534 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 08:54:40.030 | INFO     | httpx._client:_send_single_request:1786 - HTTP Request: POST https://xcx.xynetweb.com/service-app/jqrWrd/querySpkc "HTTP/1.1 200 " | cid=f7ccc18a
+2026-07-31 08:54:40.038 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 504.61ms
+2026-07-31 08:54:43.380 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/log/list
+2026-07-31 08:54:43.407 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 26.53ms
+2026-07-31 08:54:47.227 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/log/detail/10
+2026-07-31 08:54:47.658 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 431.16ms
+2026-07-31 08:55:00.572 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:55:00.594 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 22.58ms
+2026-07-31 08:55:05.397 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 08:55:06.053 | INFO     | httpx._client:_send_single_request:1786 - HTTP Request: POST https://xcx.xynetweb.com/service-app/jqrWrd/querySpkc "HTTP/1.1 400 " | cid=f72faf51
+2026-07-31 08:55:06.084 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 400, 响应内容长度: 0, 处理时间: 686.92ms
+2026-07-31 08:55:10.880 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 08:55:14.113 | INFO     | httpx._client:_send_single_request:1786 - HTTP Request: POST https://xcx.xynetweb.com/service-app/jqrWrd/querySpkc "HTTP/1.1 200 " | cid=1438f189
+2026-07-31 08:55:14.128 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 3248.42ms
+2026-07-31 08:55:18.282 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/log/list
+2026-07-31 08:55:18.308 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 26.04ms
+2026-07-31 08:55:28.545 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:55:28.569 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 24.06ms
+2026-07-31 08:55:57.195 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/7
+2026-07-31 08:55:57.209 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 14.07ms
+2026-07-31 08:56:04.334 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/7
+2026-07-31 08:56:04.349 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 14.51ms
+2026-07-31 08:56:19.572 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/7
+2026-07-31 08:56:19.587 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 15.39ms
+2026-07-31 08:56:22.666 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/7
+2026-07-31 08:56:22.680 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 14.02ms
+2026-07-31 08:56:27.432 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: PUT,请求路径: /api/v1/relay/config/update/7
+2026-07-31 08:56:27.452 | INFO     | app.api.v1.module_relay.controller:update_config:105 - 更新接口配置成功: 7 | cid=ab249fe7
+2026-07-31 08:56:27.467 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 35.07ms
+2026-07-31 08:56:27.486 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:56:27.502 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 16.03ms
+2026-07-31 08:56:38.011 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 08:56:39.050 | INFO     | httpx._client:_send_single_request:1786 - HTTP Request: POST https://xcx.xynetweb.com/service-app/jqrWrd/querySpkc "HTTP/1.1 200 " | cid=c7de7c53
+2026-07-31 08:56:39.054 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 1043.0ms
+2026-07-31 08:56:43.299 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/log/list
+2026-07-31 08:56:43.316 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 17.54ms
+2026-07-31 08:56:50.928 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:56:50.942 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 14.54ms
+2026-07-31 08:57:04.040 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/7
+2026-07-31 08:57:04.798 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 758.72ms
+2026-07-31 08:57:53.188 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/record/list
+2026-07-31 08:57:53.235 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 46.84ms
+2026-07-31 08:57:53.676 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/app/list
+2026-07-31 08:57:53.721 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 45.09ms
+2026-07-31 08:57:57.910 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/app/detail/1
+2026-07-31 08:57:57.936 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 27.55ms
+2026-07-31 08:58:03.452 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/app/detail/1
+2026-07-31 08:58:03.478 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 26.53ms
+2026-07-31 08:58:30.656 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/app/available
+2026-07-31 08:58:30.685 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 29.54ms
+2026-07-31 08:58:41.098 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 08:58:41.114 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 16.13ms
+2026-07-31 09:09:06.958 | WARNING  | uvicorn.supervisors.basereload:run:54 - StatReload detected changes in 'app\api\v1\module_relay\model.py'. Reloading...
+2026-07-31 09:09:20.279 | INFO     | app.scripts.init_app:lifespan:87 - ✅ 定时任务调度器已关闭
+2026-07-31 09:09:20.280 | INFO     | apscheduler.schedulers.base:shutdown:245 - Scheduler has been shut down
+2026-07-31 09:09:20.280 | INFO     | app.core.ap_scheduler:_handle_scheduler_shutdown:369 - 调度器已关闭
+2026-07-31 09:09:20.285 | INFO     | app.scripts.init_app:lifespan:89 - ✅ 请求限制器已关闭
+2026-07-31 09:09:20.285 | INFO     | app.core.database:redis_connect:176 - ✅️ Redis连接已关闭
+2026-07-31 09:09:20.285 | INFO     | app.scripts.init_app:lifespan:91 - ✅ 全局事件模块卸载完成
+2026-07-31 09:09:20.285 | INFO     | app.scripts.init_app:lifespan:96 - ✅ 百炼 HTTP 连接池已关闭
+2026-07-31 09:09:24.275 | INFO     | app.core.discover:get_dynamic_router:69 - 🚀 开始动态路由发现与注册
+2026-07-31 09:09:25.599 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /ai (子路由数: 6)
+2026-07-31 09:09:25.612 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /bailian (子路由数: 17)
+2026-07-31 09:09:25.628 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /example (子路由数: 18)
+2026-07-31 09:09:25.638 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /generator (子路由数: 12)
+2026-07-31 09:09:25.663 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /task (子路由数: 37)
+2026-07-31 09:09:25.663 | INFO     | app.core.discover:get_dynamic_router:161 - ✅️ 动态路由发现完成: 共 5 个容器前缀
+2026-07-31 09:09:25.736 | INFO     | app.scripts.init_app:register_routers:183 - ✅ Prometheus Metrics 端点已启用 (/metrics)
+2026-07-31 09:09:25.766 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:09:25.767 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant_config 表数据初始化（表已存在 12 条记录）
+2026-07-31 09:09:25.768 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_menu 表数据初始化（表已存在 227 条记录）
+2026-07-31 09:09:25.769 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_param 表数据初始化（表已存在 5 条记录）
+2026-07-31 09:09:25.769 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dept 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:09:25.770 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_role 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:09:25.771 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_type 表数据初始化（表已存在 10 条记录）
+2026-07-31 09:09:25.771 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_data 表数据初始化（表已存在 34 条记录）
+2026-07-31 09:09:25.772 | WARNING  | app.scripts.initialize:__init_data:85 - ⚠️  跳过 sys_position 表，无初始化数据
+2026-07-31 09:09:25.773 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user 表数据初始化（表已存在 3 条记录）
+2026-07-31 09:09:25.774 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user_roles 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:09:25.775 | INFO     | app.scripts.init_app:lifespan:45 - ✅ mysql数据库初始化完成
+2026-07-31 09:09:25.776 | INFO     | app.scripts.init_app:lifespan:49 - ✅ 全局事件模块加载完成
+2026-07-31 09:09:25.956 | INFO     | app.scripts.init_app:lifespan:51 - ✅ Redis系统配置初始化完成
+2026-07-31 09:09:25.969 | INFO     | app.scripts.init_app:lifespan:53 - ✅ Redis数据字典初始化完成
+2026-07-31 09:09:25.973 | INFO     | app.api.v1.module_system.tenant.service:init_tenant_config_cache:550 - ✅ 租户[系统租户](id=1) 12 条配置已缓存到 Redis
+2026-07-31 09:09:25.974 | INFO     | app.scripts.init_app:lifespan:55 - ✅ Redis租户配置初始化完成
+2026-07-31 09:09:25.978 | INFO     | apscheduler.schedulers.base:start:214 - Scheduler started
+2026-07-31 09:09:25.978 | INFO     | app.scripts.init_app:lifespan:57 - ✅ 定时任务调度器初始化完成
+2026-07-31 09:09:25.983 | INFO     | app.scripts.init_app:lifespan:64 - ✅ 请求限流器初始化完成
+2026-07-31 09:09:35.645 | WARNING  | uvicorn.supervisors.basereload:run:54 - StatReload detected changes in 'app\api\v1\module_relay\schema.py'. Reloading...
+2026-07-31 09:09:50.303 | INFO     | app.scripts.init_app:lifespan:87 - ✅ 定时任务调度器已关闭
+2026-07-31 09:09:50.304 | INFO     | apscheduler.schedulers.base:shutdown:245 - Scheduler has been shut down
+2026-07-31 09:09:50.304 | INFO     | app.core.ap_scheduler:_handle_scheduler_shutdown:369 - 调度器已关闭
+2026-07-31 09:09:50.308 | INFO     | app.scripts.init_app:lifespan:89 - ✅ 请求限制器已关闭
+2026-07-31 09:09:50.309 | INFO     | app.core.database:redis_connect:176 - ✅️ Redis连接已关闭
+2026-07-31 09:09:50.309 | INFO     | app.scripts.init_app:lifespan:91 - ✅ 全局事件模块卸载完成
+2026-07-31 09:09:50.309 | INFO     | app.scripts.init_app:lifespan:96 - ✅ 百炼 HTTP 连接池已关闭
+2026-07-31 09:09:54.110 | INFO     | app.core.discover:get_dynamic_router:69 - 🚀 开始动态路由发现与注册
+2026-07-31 09:09:55.423 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /ai (子路由数: 6)
+2026-07-31 09:09:55.435 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /bailian (子路由数: 17)
+2026-07-31 09:09:55.451 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /example (子路由数: 18)
+2026-07-31 09:09:55.460 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /generator (子路由数: 12)
+2026-07-31 09:09:55.487 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /task (子路由数: 37)
+2026-07-31 09:09:55.487 | INFO     | app.core.discover:get_dynamic_router:161 - ✅️ 动态路由发现完成: 共 5 个容器前缀
+2026-07-31 09:09:55.562 | INFO     | app.scripts.init_app:register_routers:183 - ✅ Prometheus Metrics 端点已启用 (/metrics)
+2026-07-31 09:09:55.591 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:09:55.592 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant_config 表数据初始化（表已存在 12 条记录）
+2026-07-31 09:09:55.593 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_menu 表数据初始化（表已存在 227 条记录）
+2026-07-31 09:09:55.594 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_param 表数据初始化（表已存在 5 条记录）
+2026-07-31 09:09:55.594 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dept 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:09:55.595 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_role 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:09:55.595 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_type 表数据初始化（表已存在 10 条记录）
+2026-07-31 09:09:55.597 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_data 表数据初始化（表已存在 34 条记录）
+2026-07-31 09:09:55.598 | WARNING  | app.scripts.initialize:__init_data:85 - ⚠️  跳过 sys_position 表，无初始化数据
+2026-07-31 09:09:55.599 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user 表数据初始化（表已存在 3 条记录）
+2026-07-31 09:09:55.599 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user_roles 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:09:55.599 | INFO     | app.scripts.init_app:lifespan:45 - ✅ mysql数据库初始化完成
+2026-07-31 09:09:55.600 | INFO     | app.scripts.init_app:lifespan:49 - ✅ 全局事件模块加载完成
+2026-07-31 09:09:55.779 | INFO     | app.scripts.init_app:lifespan:51 - ✅ Redis系统配置初始化完成
+2026-07-31 09:09:55.792 | INFO     | app.scripts.init_app:lifespan:53 - ✅ Redis数据字典初始化完成
+2026-07-31 09:09:55.796 | INFO     | app.api.v1.module_system.tenant.service:init_tenant_config_cache:550 - ✅ 租户[系统租户](id=1) 12 条配置已缓存到 Redis
+2026-07-31 09:09:55.796 | INFO     | app.scripts.init_app:lifespan:55 - ✅ Redis租户配置初始化完成
+2026-07-31 09:09:55.821 | INFO     | apscheduler.schedulers.base:start:214 - Scheduler started
+2026-07-31 09:09:55.821 | INFO     | app.scripts.init_app:lifespan:57 - ✅ 定时任务调度器初始化完成
+2026-07-31 09:09:55.825 | INFO     | app.scripts.init_app:lifespan:64 - ✅ 请求限流器初始化完成
+2026-07-31 09:10:02.583 | WARNING  | uvicorn.supervisors.basereload:run:54 - StatReload detected changes in 'app\api\v1\module_relay\service.py'. Reloading...
+2026-07-31 09:10:05.248 | INFO     | app.scripts.init_app:lifespan:87 - ✅ 定时任务调度器已关闭
+2026-07-31 09:10:05.249 | INFO     | apscheduler.schedulers.base:shutdown:245 - Scheduler has been shut down
+2026-07-31 09:10:05.249 | INFO     | app.core.ap_scheduler:_handle_scheduler_shutdown:369 - 调度器已关闭
+2026-07-31 09:10:05.254 | INFO     | app.scripts.init_app:lifespan:89 - ✅ 请求限制器已关闭
+2026-07-31 09:10:05.254 | INFO     | app.core.database:redis_connect:176 - ✅️ Redis连接已关闭
+2026-07-31 09:10:05.254 | INFO     | app.scripts.init_app:lifespan:91 - ✅ 全局事件模块卸载完成
+2026-07-31 09:10:05.254 | INFO     | app.scripts.init_app:lifespan:96 - ✅ 百炼 HTTP 连接池已关闭
+2026-07-31 09:10:09.099 | INFO     | app.core.discover:get_dynamic_router:69 - 🚀 开始动态路由发现与注册
+2026-07-31 09:10:10.417 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /ai (子路由数: 6)
+2026-07-31 09:10:10.429 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /bailian (子路由数: 17)
+2026-07-31 09:10:10.445 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /example (子路由数: 18)
+2026-07-31 09:10:10.453 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /generator (子路由数: 12)
+2026-07-31 09:10:10.478 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /task (子路由数: 37)
+2026-07-31 09:10:10.478 | INFO     | app.core.discover:get_dynamic_router:161 - ✅️ 动态路由发现完成: 共 5 个容器前缀
+2026-07-31 09:10:10.551 | INFO     | app.scripts.init_app:register_routers:183 - ✅ Prometheus Metrics 端点已启用 (/metrics)
+2026-07-31 09:10:10.579 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:10:10.579 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant_config 表数据初始化（表已存在 12 条记录）
+2026-07-31 09:10:10.581 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_menu 表数据初始化（表已存在 227 条记录）
+2026-07-31 09:10:10.582 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_param 表数据初始化（表已存在 5 条记录）
+2026-07-31 09:10:10.583 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dept 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:10:10.584 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_role 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:10:10.585 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_type 表数据初始化（表已存在 10 条记录）
+2026-07-31 09:10:10.586 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_data 表数据初始化（表已存在 34 条记录）
+2026-07-31 09:10:10.587 | WARNING  | app.scripts.initialize:__init_data:85 - ⚠️  跳过 sys_position 表，无初始化数据
+2026-07-31 09:10:10.588 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user 表数据初始化（表已存在 3 条记录）
+2026-07-31 09:10:10.589 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user_roles 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:10:10.589 | INFO     | app.scripts.init_app:lifespan:45 - ✅ mysql数据库初始化完成
+2026-07-31 09:10:10.590 | INFO     | app.scripts.init_app:lifespan:49 - ✅ 全局事件模块加载完成
+2026-07-31 09:10:10.767 | INFO     | app.scripts.init_app:lifespan:51 - ✅ Redis系统配置初始化完成
+2026-07-31 09:10:10.781 | INFO     | app.scripts.init_app:lifespan:53 - ✅ Redis数据字典初始化完成
+2026-07-31 09:10:10.787 | INFO     | app.api.v1.module_system.tenant.service:init_tenant_config_cache:550 - ✅ 租户[系统租户](id=1) 12 条配置已缓存到 Redis
+2026-07-31 09:10:10.787 | INFO     | app.scripts.init_app:lifespan:55 - ✅ Redis租户配置初始化完成
+2026-07-31 09:10:10.814 | INFO     | apscheduler.schedulers.base:start:214 - Scheduler started
+2026-07-31 09:10:10.815 | INFO     | app.scripts.init_app:lifespan:57 - ✅ 定时任务调度器初始化完成
+2026-07-31 09:10:10.818 | INFO     | app.scripts.init_app:lifespan:64 - ✅ 请求限流器初始化完成
+2026-07-31 09:10:14.675 | WARNING  | uvicorn.supervisors.basereload:run:54 - StatReload detected changes in 'app\api\v1\module_relay\service.py'. Reloading...
+2026-07-31 09:10:20.336 | INFO     | app.scripts.init_app:lifespan:87 - ✅ 定时任务调度器已关闭
+2026-07-31 09:10:20.337 | INFO     | apscheduler.schedulers.base:shutdown:245 - Scheduler has been shut down
+2026-07-31 09:10:20.337 | INFO     | app.core.ap_scheduler:_handle_scheduler_shutdown:369 - 调度器已关闭
+2026-07-31 09:10:20.341 | INFO     | app.scripts.init_app:lifespan:89 - ✅ 请求限制器已关闭
+2026-07-31 09:10:20.341 | INFO     | app.core.database:redis_connect:176 - ✅️ Redis连接已关闭
+2026-07-31 09:10:20.341 | INFO     | app.scripts.init_app:lifespan:91 - ✅ 全局事件模块卸载完成
+2026-07-31 09:10:20.341 | INFO     | app.scripts.init_app:lifespan:96 - ✅ 百炼 HTTP 连接池已关闭
+2026-07-31 09:10:24.173 | INFO     | app.core.discover:get_dynamic_router:69 - 🚀 开始动态路由发现与注册
+2026-07-31 09:10:25.493 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /ai (子路由数: 6)
+2026-07-31 09:10:25.505 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /bailian (子路由数: 17)
+2026-07-31 09:10:25.521 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /example (子路由数: 18)
+2026-07-31 09:10:25.529 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /generator (子路由数: 12)
+2026-07-31 09:10:25.555 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /task (子路由数: 37)
+2026-07-31 09:10:25.555 | INFO     | app.core.discover:get_dynamic_router:161 - ✅️ 动态路由发现完成: 共 5 个容器前缀
+2026-07-31 09:10:25.629 | INFO     | app.scripts.init_app:register_routers:183 - ✅ Prometheus Metrics 端点已启用 (/metrics)
+2026-07-31 09:10:25.658 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:10:25.659 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant_config 表数据初始化（表已存在 12 条记录）
+2026-07-31 09:10:25.659 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_menu 表数据初始化（表已存在 227 条记录）
+2026-07-31 09:10:25.661 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_param 表数据初始化（表已存在 5 条记录）
+2026-07-31 09:10:25.661 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dept 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:10:25.662 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_role 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:10:25.663 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_type 表数据初始化（表已存在 10 条记录）
+2026-07-31 09:10:25.663 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_data 表数据初始化（表已存在 34 条记录）
+2026-07-31 09:10:25.664 | WARNING  | app.scripts.initialize:__init_data:85 - ⚠️  跳过 sys_position 表，无初始化数据
+2026-07-31 09:10:25.665 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user 表数据初始化（表已存在 3 条记录）
+2026-07-31 09:10:25.666 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user_roles 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:10:25.666 | INFO     | app.scripts.init_app:lifespan:45 - ✅ mysql数据库初始化完成
+2026-07-31 09:10:25.667 | INFO     | app.scripts.init_app:lifespan:49 - ✅ 全局事件模块加载完成
+2026-07-31 09:10:25.844 | INFO     | app.scripts.init_app:lifespan:51 - ✅ Redis系统配置初始化完成
+2026-07-31 09:10:25.859 | INFO     | app.scripts.init_app:lifespan:53 - ✅ Redis数据字典初始化完成
+2026-07-31 09:10:25.864 | INFO     | app.api.v1.module_system.tenant.service:init_tenant_config_cache:550 - ✅ 租户[系统租户](id=1) 12 条配置已缓存到 Redis
+2026-07-31 09:10:25.865 | INFO     | app.scripts.init_app:lifespan:55 - ✅ Redis租户配置初始化完成
+2026-07-31 09:10:25.868 | INFO     | apscheduler.schedulers.base:start:214 - Scheduler started
+2026-07-31 09:10:25.869 | INFO     | app.scripts.init_app:lifespan:57 - ✅ 定时任务调度器初始化完成
+2026-07-31 09:10:25.872 | INFO     | app.scripts.init_app:lifespan:64 - ✅ 请求限流器初始化完成
+2026-07-31 09:10:44.249 | WARNING  | uvicorn.supervisors.basereload:run:54 - StatReload detected changes in 'app\api\v1\module_relay\service.py'. Reloading...
+2026-07-31 09:10:50.296 | INFO     | app.scripts.init_app:lifespan:87 - ✅ 定时任务调度器已关闭
+2026-07-31 09:10:50.296 | INFO     | apscheduler.schedulers.base:shutdown:245 - Scheduler has been shut down
+2026-07-31 09:10:50.296 | INFO     | app.core.ap_scheduler:_handle_scheduler_shutdown:369 - 调度器已关闭
+2026-07-31 09:10:50.301 | INFO     | app.scripts.init_app:lifespan:89 - ✅ 请求限制器已关闭
+2026-07-31 09:10:50.301 | INFO     | app.core.database:redis_connect:176 - ✅️ Redis连接已关闭
+2026-07-31 09:10:50.301 | INFO     | app.scripts.init_app:lifespan:91 - ✅ 全局事件模块卸载完成
+2026-07-31 09:10:50.301 | INFO     | app.scripts.init_app:lifespan:96 - ✅ 百炼 HTTP 连接池已关闭
+2026-07-31 09:10:54.222 | INFO     | app.core.discover:get_dynamic_router:69 - 🚀 开始动态路由发现与注册
+2026-07-31 09:10:55.593 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /ai (子路由数: 6)
+2026-07-31 09:10:55.609 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /bailian (子路由数: 17)
+2026-07-31 09:10:55.626 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /example (子路由数: 18)
+2026-07-31 09:10:55.634 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /generator (子路由数: 12)
+2026-07-31 09:10:55.660 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /task (子路由数: 37)
+2026-07-31 09:10:55.660 | INFO     | app.core.discover:get_dynamic_router:161 - ✅️ 动态路由发现完成: 共 5 个容器前缀
+2026-07-31 09:10:55.732 | INFO     | app.scripts.init_app:register_routers:183 - ✅ Prometheus Metrics 端点已启用 (/metrics)
+2026-07-31 09:10:55.762 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:10:55.763 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant_config 表数据初始化（表已存在 12 条记录）
+2026-07-31 09:10:55.764 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_menu 表数据初始化（表已存在 227 条记录）
+2026-07-31 09:10:55.765 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_param 表数据初始化（表已存在 5 条记录）
+2026-07-31 09:10:55.765 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dept 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:10:55.766 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_role 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:10:55.767 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_type 表数据初始化（表已存在 10 条记录）
+2026-07-31 09:10:55.767 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_data 表数据初始化（表已存在 34 条记录）
+2026-07-31 09:10:55.768 | WARNING  | app.scripts.initialize:__init_data:85 - ⚠️  跳过 sys_position 表，无初始化数据
+2026-07-31 09:10:55.769 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user 表数据初始化（表已存在 3 条记录）
+2026-07-31 09:10:55.769 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user_roles 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:10:55.770 | INFO     | app.scripts.init_app:lifespan:45 - ✅ mysql数据库初始化完成
+2026-07-31 09:10:55.772 | INFO     | app.scripts.init_app:lifespan:49 - ✅ 全局事件模块加载完成
+2026-07-31 09:10:55.945 | INFO     | app.scripts.init_app:lifespan:51 - ✅ Redis系统配置初始化完成
+2026-07-31 09:10:55.958 | INFO     | app.scripts.init_app:lifespan:53 - ✅ Redis数据字典初始化完成
+2026-07-31 09:10:55.963 | INFO     | app.api.v1.module_system.tenant.service:init_tenant_config_cache:550 - ✅ 租户[系统租户](id=1) 12 条配置已缓存到 Redis
+2026-07-31 09:10:55.964 | INFO     | app.scripts.init_app:lifespan:55 - ✅ Redis租户配置初始化完成
+2026-07-31 09:10:55.968 | INFO     | apscheduler.schedulers.base:start:214 - Scheduler started
+2026-07-31 09:10:55.968 | INFO     | app.scripts.init_app:lifespan:57 - ✅ 定时任务调度器初始化完成
+2026-07-31 09:10:55.972 | INFO     | app.scripts.init_app:lifespan:64 - ✅ 请求限流器初始化完成
+2026-07-31 09:13:07.735 | WARNING  | uvicorn.supervisors.basereload:run:54 - StatReload detected changes in 'app\api\v1\module_relay\controller.py'. Reloading...
+2026-07-31 09:13:20.611 | INFO     | app.scripts.init_app:lifespan:87 - ✅ 定时任务调度器已关闭
+2026-07-31 09:13:20.611 | INFO     | apscheduler.schedulers.base:shutdown:245 - Scheduler has been shut down
+2026-07-31 09:13:20.612 | INFO     | app.core.ap_scheduler:_handle_scheduler_shutdown:369 - 调度器已关闭
+2026-07-31 09:13:20.616 | INFO     | app.scripts.init_app:lifespan:89 - ✅ 请求限制器已关闭
+2026-07-31 09:13:20.617 | INFO     | app.core.database:redis_connect:176 - ✅️ Redis连接已关闭
+2026-07-31 09:13:20.617 | INFO     | app.scripts.init_app:lifespan:91 - ✅ 全局事件模块卸载完成
+2026-07-31 09:13:20.617 | INFO     | app.scripts.init_app:lifespan:96 - ✅ 百炼 HTTP 连接池已关闭
+2026-07-31 09:14:02.878 | WARNING  | uvicorn.supervisors.basereload:run:54 - StatReload detected changes in 'app\api\v1\module_relay\controller.py'. Reloading...
+2026-07-31 09:16:13.224 | WARNING  | uvicorn.supervisors.basereload:run:54 - StatReload detected changes in 'app\api\v1\module_relay\controller.py'. Reloading...
+2026-07-31 09:16:16.537 | INFO     | app.core.discover:get_dynamic_router:69 - 🚀 开始动态路由发现与注册
+2026-07-31 09:16:17.839 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /ai (子路由数: 6)
+2026-07-31 09:16:17.851 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /bailian (子路由数: 17)
+2026-07-31 09:16:17.866 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /example (子路由数: 18)
+2026-07-31 09:16:17.875 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /generator (子路由数: 12)
+2026-07-31 09:16:17.899 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /task (子路由数: 37)
+2026-07-31 09:16:17.899 | INFO     | app.core.discover:get_dynamic_router:161 - ✅️ 动态路由发现完成: 共 5 个容器前缀
+2026-07-31 09:16:17.974 | INFO     | app.scripts.init_app:register_routers:183 - ✅ Prometheus Metrics 端点已启用 (/metrics)
+2026-07-31 09:16:18.003 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:16:18.004 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant_config 表数据初始化（表已存在 12 条记录）
+2026-07-31 09:16:18.004 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_menu 表数据初始化（表已存在 227 条记录）
+2026-07-31 09:16:18.006 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_param 表数据初始化（表已存在 5 条记录）
+2026-07-31 09:16:18.007 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dept 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:16:18.007 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_role 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:16:18.008 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_type 表数据初始化（表已存在 10 条记录）
+2026-07-31 09:16:18.009 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_data 表数据初始化（表已存在 34 条记录）
+2026-07-31 09:16:18.011 | WARNING  | app.scripts.initialize:__init_data:85 - ⚠️  跳过 sys_position 表，无初始化数据
+2026-07-31 09:16:18.011 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user 表数据初始化（表已存在 3 条记录）
+2026-07-31 09:16:18.012 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user_roles 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:16:18.013 | INFO     | app.scripts.init_app:lifespan:45 - ✅ mysql数据库初始化完成
+2026-07-31 09:16:18.014 | INFO     | app.scripts.init_app:lifespan:49 - ✅ 全局事件模块加载完成
+2026-07-31 09:16:18.188 | INFO     | app.scripts.init_app:lifespan:51 - ✅ Redis系统配置初始化完成
+2026-07-31 09:16:18.202 | INFO     | app.scripts.init_app:lifespan:53 - ✅ Redis数据字典初始化完成
+2026-07-31 09:16:18.206 | INFO     | app.api.v1.module_system.tenant.service:init_tenant_config_cache:550 - ✅ 租户[系统租户](id=1) 12 条配置已缓存到 Redis
+2026-07-31 09:16:18.207 | INFO     | app.scripts.init_app:lifespan:55 - ✅ Redis租户配置初始化完成
+2026-07-31 09:16:18.227 | INFO     | apscheduler.schedulers.base:start:214 - Scheduler started
+2026-07-31 09:16:18.228 | INFO     | app.scripts.init_app:lifespan:57 - ✅ 定时任务调度器初始化完成
+2026-07-31 09:16:18.232 | INFO     | app.scripts.init_app:lifespan:64 - ✅ 请求限流器初始化完成
+2026-07-31 09:17:33.192 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 09:17:33.224 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.access_token' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.request_body, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.access_token, relay_config.token_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=84ad0a1c
+2026-07-31 09:17:33.237 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 500, 响应内容长度: 0, 处理时间: 44.57ms
+2026-07-31 09:17:50.052 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 09:17:50.066 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.access_token' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.request_body, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.access_token, relay_config.token_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=91575382
+2026-07-31 09:17:50.067 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 500, 响应内容长度: 0, 处理时间: 15.51ms
+2026-07-31 09:19:03.985 | INFO     | app.scripts.init_app:lifespan:87 - ✅ 定时任务调度器已关闭
+2026-07-31 09:19:03.986 | INFO     | apscheduler.schedulers.base:shutdown:245 - Scheduler has been shut down
+2026-07-31 09:19:03.986 | INFO     | app.core.ap_scheduler:_handle_scheduler_shutdown:369 - 调度器已关闭
+2026-07-31 09:19:03.988 | ERROR    | app.core.ap_scheduler:_update_scheduler_status:490 - 更新调度器状态失败: (pymysql.err.OperationalError) (1049, "Unknown database 'testdb'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-07-31 09:19:03.988 | INFO     | app.scripts.init_app:lifespan:89 - ✅ 请求限制器已关闭
+2026-07-31 09:19:03.989 | INFO     | app.core.database:redis_connect:176 - ✅️ Redis连接已关闭
+2026-07-31 09:19:03.989 | INFO     | app.scripts.init_app:lifespan:91 - ✅ 全局事件模块卸载完成
+2026-07-31 09:19:03.989 | INFO     | app.scripts.init_app:lifespan:96 - ✅ 百炼 HTTP 连接池已关闭
+2026-07-31 09:19:20.245 | INFO     | uvicorn.supervisors.basereload:shutdown:111 - Stopping reloader process [24740]
+2026-07-31 09:19:22.721 | INFO     | uvicorn.config:__init__:317 - Will watch for changes in these directories: ['D:\\Desktop\\FastapiAdmin-master\\backend']
+2026-07-31 09:19:22.723 | INFO     | uvicorn.config:bind_socket:523 - Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
+2026-07-31 09:19:22.724 | INFO     | uvicorn.supervisors.basereload:startup:79 - Started reloader process [32620] using StatReload
+2026-07-31 09:19:26.247 | INFO     | app.core.discover:get_dynamic_router:69 - 🚀 开始动态路由发现与注册
+2026-07-31 09:19:27.593 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /ai (子路由数: 6)
+2026-07-31 09:19:27.605 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /bailian (子路由数: 17)
+2026-07-31 09:19:27.621 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /example (子路由数: 18)
+2026-07-31 09:19:27.631 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /generator (子路由数: 12)
+2026-07-31 09:19:27.656 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /task (子路由数: 37)
+2026-07-31 09:19:27.656 | INFO     | app.core.discover:get_dynamic_router:161 - ✅️ 动态路由发现完成: 共 5 个容器前缀
+2026-07-31 09:19:27.728 | INFO     | app.scripts.init_app:register_routers:183 - ✅ Prometheus Metrics 端点已启用 (/metrics)
+2026-07-31 09:19:30.829 | INFO     | app.scripts.initialize:__init_data:119 - ✅️ 已向 sys_tenant 表写入初始化数据
+2026-07-31 09:19:30.838 | INFO     | app.scripts.initialize:__init_data:119 - ✅️ 已向 sys_tenant_config 表写入初始化数据
+2026-07-31 09:19:30.953 | INFO     | app.scripts.initialize:__init_data:119 - ✅️ 已向 sys_menu 表写入初始化数据
+2026-07-31 09:19:30.957 | INFO     | app.scripts.initialize:__init_data:119 - ✅️ 已向 sys_param 表写入初始化数据
+2026-07-31 09:19:30.961 | INFO     | app.scripts.initialize:__init_data:119 - ✅️ 已向 sys_dept 表写入初始化数据
+2026-07-31 09:19:30.964 | INFO     | app.scripts.initialize:__init_data:119 - ✅️ 已向 sys_role 表写入初始化数据
+2026-07-31 09:19:30.969 | INFO     | app.scripts.initialize:__init_data:119 - ✅️ 已向 sys_dict_type 表写入初始化数据
+2026-07-31 09:19:30.985 | INFO     | app.scripts.initialize:__init_data:119 - ✅️ 已向 sys_dict_data 表写入初始化数据
+2026-07-31 09:19:30.987 | WARNING  | app.scripts.initialize:__init_data:85 - ⚠️  跳过 sys_position 表，无初始化数据
+2026-07-31 09:19:30.993 | INFO     | app.scripts.initialize:__init_data:119 - ✅️ 已向 sys_user 表写入初始化数据
+2026-07-31 09:19:30.996 | INFO     | app.scripts.initialize:__init_data:119 - ✅️ 已向 sys_user_roles 表写入初始化数据
+2026-07-31 09:19:30.997 | INFO     | app.scripts.init_app:lifespan:45 - ✅ mysql数据库初始化完成
+2026-07-31 09:19:30.999 | INFO     | app.scripts.init_app:lifespan:49 - ✅ 全局事件模块加载完成
+2026-07-31 09:19:31.003 | INFO     | app.scripts.init_app:lifespan:51 - ✅ Redis系统配置初始化完成
+2026-07-31 09:19:31.019 | INFO     | app.scripts.init_app:lifespan:53 - ✅ Redis数据字典初始化完成
+2026-07-31 09:19:31.026 | INFO     | app.api.v1.module_system.tenant.service:init_tenant_config_cache:550 - ✅ 租户[系统租户](id=1) 12 条配置已缓存到 Redis
+2026-07-31 09:19:31.028 | INFO     | app.scripts.init_app:lifespan:55 - ✅ Redis租户配置初始化完成
+2026-07-31 09:19:31.054 | INFO     | apscheduler.schedulers.base:start:214 - Scheduler started
+2026-07-31 09:19:31.054 | INFO     | app.scripts.init_app:lifespan:57 - ✅ 定时任务调度器初始化完成
+2026-07-31 09:19:31.059 | INFO     | app.scripts.init_app:lifespan:64 - ✅ 请求限流器初始化完成
+2026-07-31 09:19:31.255 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/user/current/info
+2026-07-31 09:19:31.309 | INFO     | app.api.v1.module_system.user.controller:get_current_user_info_controller:52 - 获取当前用户信息成功 | cid=3eb0e974
+2026-07-31 09:19:31.315 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 59.98ms
+2026-07-31 09:19:33.496 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/param/info
+2026-07-31 09:19:33.497 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/notice/panel
+2026-07-31 09:19:33.501 | INFO     | app.api.v1.module_system.params.controller:get_init_obj_controller:264 - 获取初始化缓存参数成功 [{'id': 4, 'uuid': '5de68f2c-7c66-46dc-aaee-6c2bc8b8c3e7', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '访问IP黑名单', 'config_key': 'ip_black_list', 'config_value': '[]', 'config_type': True}, {'id': 2, 'uuid': '3780f1e4-237a-4db5-955e-29527ffaecca', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示访问IP白名单', 'config_key': 'ip_white_list', 'config_value': '["127.0.0.1"]', 'config_type': True}, {'id': 3, 'uuid': '035d5d6d-7a55-4ed4-91c9-bfd114ea50ea', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '接口白名单', 'config_key': 'white_api_list_path', 'config_value': '["/api/v1/system/auth/login", "/api/v1/system/auth/token/refresh", "/api/v1/system/auth/captcha/get", "/api/v1/system/auth/logout", "/api/v1/system/config/info", "/api/v1/system/user/current/info", "/api/v1/system/notice/available", "/api/v1/system/auth/auto-login/users", "/api/v1/system/auth/auto-login/token", "/api/v1/system/auth/auto-login", "/api/v1/bailian/open/ask"]', 'config_type': True}, {'id': 5, 'uuid': 'b1274883-5adf-4ded-84b3-27cc09889944', 'status': '0', 'description': None, 'created_time': '2026-07-30 17:09:17', 'updated_time': '2026-07-30 17:09:17', 'is_deleted': False, 'deleted_time': None, 'config_name': '调度器状态', 'config_key': 'scheduler_status', 'config_value': 'stopped', 'config_type': True}, {'id': 1, 'uuid': 'd3a2c57a-6006-463f-b766-b8d795977f6c', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示模式启用', 'config_key': 'demo_enable', 'config_value': 'false', 'config_type': True}] | cid=0ab76f56
+2026-07-31 09:19:33.504 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 8.01ms
+2026-07-31 09:19:33.519 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 22.52ms
+2026-07-31 09:19:33.648 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/tenant/1/config/info
+2026-07-31 09:19:33.652 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 3.51ms
+2026-07-31 09:19:39.622 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 09:19:39.640 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 18.06ms
+2026-07-31 09:19:55.395 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/config/create
+2026-07-31 09:19:55.414 | INFO     | app.api.v1.module_relay.controller:create_config:89 - 创建接口配置成功：cs | cid=9174f52b
+2026-07-31 09:19:55.437 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 42.09ms
+2026-07-31 09:19:55.451 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 09:19:55.468 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 16.55ms
+2026-07-31 09:19:59.811 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/1
+2026-07-31 09:19:59.827 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 16.52ms
+2026-07-31 09:20:19.713 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/1
+2026-07-31 09:20:19.735 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 22.55ms
+2026-07-31 09:20:26.852 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/log/list
+2026-07-31 09:20:26.877 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 26.24ms
+2026-07-31 09:20:27.836 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 09:20:27.860 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 24.01ms
+2026-07-31 09:20:28.761 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/log/list
+2026-07-31 09:20:28.786 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 25.03ms
+2026-07-31 09:20:30.044 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/record/list
+2026-07-31 09:20:30.070 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 26.53ms
+2026-07-31 09:20:30.377 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/app/list
+2026-07-31 09:20:30.404 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 27.1ms
+2026-07-31 09:20:31.628 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/app/available
+2026-07-31 09:20:31.651 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 22.55ms
+2026-07-31 09:20:32.001 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/record/list
+2026-07-31 09:20:32.025 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 23.56ms
+2026-07-31 09:20:32.356 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/log/list
+2026-07-31 09:20:32.380 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 23.55ms
+2026-07-31 09:22:59.928 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/app/list
+2026-07-31 09:22:59.943 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 15.06ms
+2026-07-31 09:23:00.517 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/app/available
+2026-07-31 09:23:00.531 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 14.02ms
+2026-07-31 09:23:02.043 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/app/list
+2026-07-31 09:23:02.058 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 15.52ms
+2026-07-31 09:23:02.618 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/record/list
+2026-07-31 09:23:02.645 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 27.55ms
+2026-07-31 09:23:03.354 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/record/statistics
+2026-07-31 09:23:03.384 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 29.53ms
+2026-07-31 09:24:23.843 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/user/current/info
+2026-07-31 09:24:23.876 | INFO     | app.api.v1.module_system.user.controller:get_current_user_info_controller:52 - 获取当前用户信息成功 | cid=1ca70609
+2026-07-31 09:24:23.882 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 39.3ms
+2026-07-31 09:24:24.160 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/param/info
+2026-07-31 09:24:24.161 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/notice/panel
+2026-07-31 09:24:24.162 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/record/statistics
+2026-07-31 09:24:24.167 | INFO     | app.api.v1.module_system.params.controller:get_init_obj_controller:264 - 获取初始化缓存参数成功 [{'id': 4, 'uuid': '5de68f2c-7c66-46dc-aaee-6c2bc8b8c3e7', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '访问IP黑名单', 'config_key': 'ip_black_list', 'config_value': '[]', 'config_type': True}, {'id': 2, 'uuid': '3780f1e4-237a-4db5-955e-29527ffaecca', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示访问IP白名单', 'config_key': 'ip_white_list', 'config_value': '["127.0.0.1"]', 'config_type': True}, {'id': 3, 'uuid': '035d5d6d-7a55-4ed4-91c9-bfd114ea50ea', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '接口白名单', 'config_key': 'white_api_list_path', 'config_value': '["/api/v1/system/auth/login", "/api/v1/system/auth/token/refresh", "/api/v1/system/auth/captcha/get", "/api/v1/system/auth/logout", "/api/v1/system/config/info", "/api/v1/system/user/current/info", "/api/v1/system/notice/available", "/api/v1/system/auth/auto-login/users", "/api/v1/system/auth/auto-login/token", "/api/v1/system/auth/auto-login", "/api/v1/bailian/open/ask"]', 'config_type': True}, {'id': 5, 'uuid': 'b1274883-5adf-4ded-84b3-27cc09889944', 'status': '0', 'description': None, 'created_time': '2026-07-30 17:09:17', 'updated_time': '2026-07-30 17:09:17', 'is_deleted': False, 'deleted_time': None, 'config_name': '调度器状态', 'config_key': 'scheduler_status', 'config_value': 'stopped', 'config_type': True}, {'id': 1, 'uuid': 'd3a2c57a-6006-463f-b766-b8d795977f6c', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示模式启用', 'config_key': 'demo_enable', 'config_value': 'false', 'config_type': True}] | cid=ee97cd84
+2026-07-31 09:24:24.171 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 10.51ms
+2026-07-31 09:24:24.202 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 39.35ms
+2026-07-31 09:24:24.218 | WARNING  | app.api.v1.module_system.notice.service:get_panel_data_service:303 - 获取面板消息数据失败（操作日志表可能不存在），已跳过 | cid=013adf42
+2026-07-31 09:24:24.221 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/tenant/1/config/info
+2026-07-31 09:24:24.221 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 59.13ms
+2026-07-31 09:24:24.225 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 4.48ms
+2026-07-31 09:24:38.085 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/user/current/info
+2026-07-31 09:24:38.121 | INFO     | app.api.v1.module_system.user.controller:get_current_user_info_controller:52 - 获取当前用户信息成功 | cid=3c65ef3c
+2026-07-31 09:24:38.126 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 41.05ms
+2026-07-31 09:24:38.421 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/param/info
+2026-07-31 09:24:38.422 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/notice/panel
+2026-07-31 09:24:38.424 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/bailian/record/statistics
+2026-07-31 09:24:38.428 | INFO     | app.api.v1.module_system.params.controller:get_init_obj_controller:264 - 获取初始化缓存参数成功 [{'id': 4, 'uuid': '5de68f2c-7c66-46dc-aaee-6c2bc8b8c3e7', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '访问IP黑名单', 'config_key': 'ip_black_list', 'config_value': '[]', 'config_type': True}, {'id': 2, 'uuid': '3780f1e4-237a-4db5-955e-29527ffaecca', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示访问IP白名单', 'config_key': 'ip_white_list', 'config_value': '["127.0.0.1"]', 'config_type': True}, {'id': 3, 'uuid': '035d5d6d-7a55-4ed4-91c9-bfd114ea50ea', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '接口白名单', 'config_key': 'white_api_list_path', 'config_value': '["/api/v1/system/auth/login", "/api/v1/system/auth/token/refresh", "/api/v1/system/auth/captcha/get", "/api/v1/system/auth/logout", "/api/v1/system/config/info", "/api/v1/system/user/current/info", "/api/v1/system/notice/available", "/api/v1/system/auth/auto-login/users", "/api/v1/system/auth/auto-login/token", "/api/v1/system/auth/auto-login", "/api/v1/bailian/open/ask"]', 'config_type': True}, {'id': 5, 'uuid': 'b1274883-5adf-4ded-84b3-27cc09889944', 'status': '0', 'description': None, 'created_time': '2026-07-30 17:09:17', 'updated_time': '2026-07-30 17:09:17', 'is_deleted': False, 'deleted_time': None, 'config_name': '调度器状态', 'config_key': 'scheduler_status', 'config_value': 'stopped', 'config_type': True}, {'id': 1, 'uuid': 'd3a2c57a-6006-463f-b766-b8d795977f6c', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示模式启用', 'config_key': 'demo_enable', 'config_value': 'false', 'config_type': True}] | cid=d8b21e2f
+2026-07-31 09:24:38.431 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 9.53ms
+2026-07-31 09:24:38.466 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 42.18ms
+2026-07-31 09:24:38.472 | WARNING  | app.api.v1.module_system.notice.service:get_panel_data_service:303 - 获取面板消息数据失败（操作日志表可能不存在），已跳过 | cid=8cacd2f7
+2026-07-31 09:24:38.473 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 50.7ms
+2026-07-31 09:24:38.490 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/tenant/1/config/info
+2026-07-31 09:24:38.493 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 2.51ms
+2026-07-31 09:24:46.375 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/dict/type/list
+2026-07-31 09:24:46.399 | INFO     | app.api.v1.module_system.dict.controller:get_type_list_controller:91 - 查询字典类型列表成功 | cid=c6b11983
+2026-07-31 09:24:46.403 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 28.01ms
+2026-07-31 09:24:50.544 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/log/list
+2026-07-31 09:24:50.568 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 24.53ms
+2026-07-31 09:24:52.236 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/ljdoc
+2026-07-31 09:24:52.245 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 8.52ms
+2026-07-31 09:24:54.831 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/generator/gencode/list
+2026-07-31 09:24:54.859 | INFO     | app.plugin.module_generator.gencode.controller:gen_table_list_controller:59 - 获取代码生成业务表列表成功 | cid=e07dd21b
+2026-07-31 09:24:54.862 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 30.54ms
+2026-07-31 09:25:22.447 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/user/current/info
+2026-07-31 09:25:22.498 | INFO     | app.api.v1.module_system.user.controller:get_current_user_info_controller:52 - 获取当前用户信息成功 | cid=21a270f0
+2026-07-31 09:25:22.509 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 62.13ms
+2026-07-31 09:25:23.048 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/param/info
+2026-07-31 09:25:23.050 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/notice/panel
+2026-07-31 09:25:23.052 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/generator/gencode/list
+2026-07-31 09:25:23.059 | INFO     | app.api.v1.module_system.params.controller:get_init_obj_controller:264 - 获取初始化缓存参数成功 [{'id': 4, 'uuid': '5de68f2c-7c66-46dc-aaee-6c2bc8b8c3e7', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '访问IP黑名单', 'config_key': 'ip_black_list', 'config_value': '[]', 'config_type': True}, {'id': 2, 'uuid': '3780f1e4-237a-4db5-955e-29527ffaecca', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示访问IP白名单', 'config_key': 'ip_white_list', 'config_value': '["127.0.0.1"]', 'config_type': True}, {'id': 3, 'uuid': '035d5d6d-7a55-4ed4-91c9-bfd114ea50ea', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '接口白名单', 'config_key': 'white_api_list_path', 'config_value': '["/api/v1/system/auth/login", "/api/v1/system/auth/token/refresh", "/api/v1/system/auth/captcha/get", "/api/v1/system/auth/logout", "/api/v1/system/config/info", "/api/v1/system/user/current/info", "/api/v1/system/notice/available", "/api/v1/system/auth/auto-login/users", "/api/v1/system/auth/auto-login/token", "/api/v1/system/auth/auto-login", "/api/v1/bailian/open/ask"]', 'config_type': True}, {'id': 5, 'uuid': 'b1274883-5adf-4ded-84b3-27cc09889944', 'status': '0', 'description': None, 'created_time': '2026-07-30 17:09:17', 'updated_time': '2026-07-30 17:09:17', 'is_deleted': False, 'deleted_time': None, 'config_name': '调度器状态', 'config_key': 'scheduler_status', 'config_value': 'stopped', 'config_type': True}, {'id': 1, 'uuid': 'd3a2c57a-6006-463f-b766-b8d795977f6c', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示模式启用', 'config_key': 'demo_enable', 'config_value': 'false', 'config_type': True}] | cid=af426a1a
+2026-07-31 09:25:23.064 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 16.04ms
+2026-07-31 09:25:23.100 | INFO     | app.plugin.module_generator.gencode.controller:gen_table_list_controller:59 - 获取代码生成业务表列表成功 | cid=28285530
+2026-07-31 09:25:23.107 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 55.11ms
+2026-07-31 09:25:23.115 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/tenant/1/config/info
+2026-07-31 09:25:23.128 | WARNING  | app.api.v1.module_system.notice.service:get_panel_data_service:303 - 获取面板消息数据失败（操作日志表可能不存在），已跳过 | cid=fb0cd995
+2026-07-31 09:25:23.131 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 16.08ms
+2026-07-31 09:25:23.134 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 84.15ms
+2026-07-31 09:27:13.719 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/user/current/info
+2026-07-31 09:27:13.772 | INFO     | app.api.v1.module_system.user.controller:get_current_user_info_controller:52 - 获取当前用户信息成功 | cid=961503cb
+2026-07-31 09:27:13.782 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 62.67ms
+2026-07-31 09:27:14.307 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/param/info
+2026-07-31 09:27:14.308 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/notice/panel
+2026-07-31 09:27:14.311 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/generator/gencode/list
+2026-07-31 09:27:14.318 | INFO     | app.api.v1.module_system.params.controller:get_init_obj_controller:264 - 获取初始化缓存参数成功 [{'id': 4, 'uuid': '5de68f2c-7c66-46dc-aaee-6c2bc8b8c3e7', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '访问IP黑名单', 'config_key': 'ip_black_list', 'config_value': '[]', 'config_type': True}, {'id': 2, 'uuid': '3780f1e4-237a-4db5-955e-29527ffaecca', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示访问IP白名单', 'config_key': 'ip_white_list', 'config_value': '["127.0.0.1"]', 'config_type': True}, {'id': 3, 'uuid': '035d5d6d-7a55-4ed4-91c9-bfd114ea50ea', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '接口白名单', 'config_key': 'white_api_list_path', 'config_value': '["/api/v1/system/auth/login", "/api/v1/system/auth/token/refresh", "/api/v1/system/auth/captcha/get", "/api/v1/system/auth/logout", "/api/v1/system/config/info", "/api/v1/system/user/current/info", "/api/v1/system/notice/available", "/api/v1/system/auth/auto-login/users", "/api/v1/system/auth/auto-login/token", "/api/v1/system/auth/auto-login", "/api/v1/bailian/open/ask"]', 'config_type': True}, {'id': 5, 'uuid': 'b1274883-5adf-4ded-84b3-27cc09889944', 'status': '0', 'description': None, 'created_time': '2026-07-30 17:09:17', 'updated_time': '2026-07-30 17:09:17', 'is_deleted': False, 'deleted_time': None, 'config_name': '调度器状态', 'config_key': 'scheduler_status', 'config_value': 'stopped', 'config_type': True}, {'id': 1, 'uuid': 'd3a2c57a-6006-463f-b766-b8d795977f6c', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示模式启用', 'config_key': 'demo_enable', 'config_value': 'false', 'config_type': True}] | cid=607c5168
+2026-07-31 09:27:14.323 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 16.64ms
+2026-07-31 09:27:14.366 | INFO     | app.plugin.module_generator.gencode.controller:gen_table_list_controller:59 - 获取代码生成业务表列表成功 | cid=efcbec8a
+2026-07-31 09:27:14.373 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 63.61ms
+2026-07-31 09:27:14.388 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/tenant/1/config/info
+2026-07-31 09:27:14.394 | WARNING  | app.api.v1.module_system.notice.service:get_panel_data_service:303 - 获取面板消息数据失败（操作日志表可能不存在），已跳过 | cid=a89d5e4e
+2026-07-31 09:27:14.398 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 11.65ms
+2026-07-31 09:27:14.399 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 91.77ms
+2026-07-31 09:27:27.169 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 09:27:27.194 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 24.55ms
+2026-07-31 09:27:30.828 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/1
+2026-07-31 09:27:30.849 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 21.04ms
+2026-07-31 09:31:25.445 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 09:31:25.461 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 16.02ms
+2026-07-31 09:31:37.240 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 09:31:37.254 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 14.73ms
+2026-07-31 09:33:21.701 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/user/current/info
+2026-07-31 09:33:21.735 | INFO     | app.api.v1.module_system.user.controller:get_current_user_info_controller:52 - 获取当前用户信息成功 | cid=b421c843
+2026-07-31 09:33:21.740 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 40.08ms
+2026-07-31 09:33:22.369 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/param/info
+2026-07-31 09:33:22.371 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/notice/panel
+2026-07-31 09:33:22.373 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 09:33:22.377 | INFO     | app.api.v1.module_system.params.controller:get_init_obj_controller:264 - 获取初始化缓存参数成功 [{'id': 4, 'uuid': '5de68f2c-7c66-46dc-aaee-6c2bc8b8c3e7', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '访问IP黑名单', 'config_key': 'ip_black_list', 'config_value': '[]', 'config_type': True}, {'id': 2, 'uuid': '3780f1e4-237a-4db5-955e-29527ffaecca', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示访问IP白名单', 'config_key': 'ip_white_list', 'config_value': '["127.0.0.1"]', 'config_type': True}, {'id': 3, 'uuid': '035d5d6d-7a55-4ed4-91c9-bfd114ea50ea', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '接口白名单', 'config_key': 'white_api_list_path', 'config_value': '["/api/v1/system/auth/login", "/api/v1/system/auth/token/refresh", "/api/v1/system/auth/captcha/get", "/api/v1/system/auth/logout", "/api/v1/system/config/info", "/api/v1/system/user/current/info", "/api/v1/system/notice/available", "/api/v1/system/auth/auto-login/users", "/api/v1/system/auth/auto-login/token", "/api/v1/system/auth/auto-login", "/api/v1/bailian/open/ask"]', 'config_type': True}, {'id': 5, 'uuid': 'b1274883-5adf-4ded-84b3-27cc09889944', 'status': '0', 'description': None, 'created_time': '2026-07-30 17:09:17', 'updated_time': '2026-07-30 17:09:17', 'is_deleted': False, 'deleted_time': None, 'config_name': '调度器状态', 'config_key': 'scheduler_status', 'config_value': 'stopped', 'config_type': True}, {'id': 1, 'uuid': 'd3a2c57a-6006-463f-b766-b8d795977f6c', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示模式启用', 'config_key': 'demo_enable', 'config_value': 'false', 'config_type': True}] | cid=f9a763a8
+2026-07-31 09:33:22.380 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 10.52ms
+2026-07-31 09:33:22.406 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 34.55ms
+2026-07-31 09:33:22.415 | WARNING  | app.api.v1.module_system.notice.service:get_panel_data_service:303 - 获取面板消息数据失败（操作日志表可能不存在），已跳过 | cid=d4f63fff
+2026-07-31 09:33:22.417 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 46.08ms
+2026-07-31 09:33:22.438 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/tenant/1/config/info
+2026-07-31 09:33:22.440 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 2.0ms
+2026-07-31 09:33:23.512 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/1
+2026-07-31 09:33:23.527 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 14.64ms
+2026-07-31 09:33:33.479 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/1
+2026-07-31 09:33:33.498 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 20.06ms
+2026-07-31 09:33:43.806 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: DELETE,请求路径: /api/v1/relay/config/delete
+2026-07-31 09:33:43.821 | INFO     | app.api.v1.module_relay.controller:delete_config:120 - 删除接口配置成功：[1] | cid=9d007176
+2026-07-31 09:33:43.833 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 27.07ms
+2026-07-31 09:33:43.857 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 09:33:43.877 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 20.54ms
+2026-07-31 09:34:02.569 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/config/create
+2026-07-31 09:34:02.590 | INFO     | app.api.v1.module_relay.controller:create_config:89 - 创建接口配置成功：cs | cid=49a186b9
+2026-07-31 09:34:02.607 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 38.19ms
+2026-07-31 09:34:02.620 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 09:34:02.643 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 23.06ms
+2026-07-31 09:34:09.249 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/2
+2026-07-31 09:34:09.269 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 20.6ms
+2026-07-31 09:34:18.302 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/2
+2026-07-31 09:34:18.324 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 21.55ms
+2026-07-31 09:37:09.477 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 09:37:09.487 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 401, 响应内容长度: 0, 处理时间: 9.52ms
+2026-07-31 09:37:20.878 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 09:37:20.884 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 401, 响应内容长度: 0, 处理时间: 5.51ms
+2026-07-31 09:37:30.335 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 09:37:30.510 | INFO     | httpx._client:_send_single_request:1786 - HTTP Request: POST https://xcx.xynetweb.com/service-app/jqrWrd/querySpkc "HTTP/1.1 200 " | cid=03e521ec
+2026-07-31 09:37:30.516 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 181.6ms
+2026-07-31 09:37:42.506 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 09:37:42.511 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 401, 响应内容长度: 0, 处理时间: 5.57ms
+2026-07-31 09:37:47.847 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 09:37:48.013 | INFO     | httpx._client:_send_single_request:1786 - HTTP Request: POST https://xcx.xynetweb.com/service-app/jqrWrd/querySpkc "HTTP/1.1 200 " | cid=e7b00626
+2026-07-31 09:37:48.018 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 170.7ms
+2026-07-31 09:42:28.847 | WARNING  | uvicorn.supervisors.basereload:run:54 - StatReload detected changes in 'app\core\tenant_middleware.py'. Reloading...
+2026-07-31 09:42:36.751 | INFO     | app.scripts.init_app:lifespan:87 - ✅ 定时任务调度器已关闭
+2026-07-31 09:42:36.752 | INFO     | apscheduler.schedulers.base:shutdown:245 - Scheduler has been shut down
+2026-07-31 09:42:36.753 | INFO     | app.core.ap_scheduler:_handle_scheduler_shutdown:369 - 调度器已关闭
+2026-07-31 09:42:36.772 | INFO     | app.scripts.init_app:lifespan:89 - ✅ 请求限制器已关闭
+2026-07-31 09:42:36.772 | INFO     | app.core.database:redis_connect:176 - ✅️ Redis连接已关闭
+2026-07-31 09:42:36.773 | INFO     | app.scripts.init_app:lifespan:91 - ✅ 全局事件模块卸载完成
+2026-07-31 09:42:36.773 | INFO     | app.scripts.init_app:lifespan:96 - ✅ 百炼 HTTP 连接池已关闭
+2026-07-31 09:42:41.131 | INFO     | app.core.discover:get_dynamic_router:69 - 🚀 开始动态路由发现与注册
+2026-07-31 09:42:42.491 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /ai (子路由数: 6)
+2026-07-31 09:42:42.503 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /bailian (子路由数: 17)
+2026-07-31 09:42:42.519 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /example (子路由数: 18)
+2026-07-31 09:42:42.529 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /generator (子路由数: 12)
+2026-07-31 09:42:42.554 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /task (子路由数: 37)
+2026-07-31 09:42:42.555 | INFO     | app.core.discover:get_dynamic_router:161 - ✅️ 动态路由发现完成: 共 5 个容器前缀
+2026-07-31 09:42:42.628 | INFO     | app.scripts.init_app:register_routers:183 - ✅ Prometheus Metrics 端点已启用 (/metrics)
+2026-07-31 09:42:42.659 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:42:42.660 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant_config 表数据初始化（表已存在 12 条记录）
+2026-07-31 09:42:42.660 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_menu 表数据初始化（表已存在 227 条记录）
+2026-07-31 09:42:42.662 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_param 表数据初始化（表已存在 5 条记录）
+2026-07-31 09:42:42.662 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dept 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:42:42.664 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_role 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:42:42.665 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_type 表数据初始化（表已存在 10 条记录）
+2026-07-31 09:42:42.666 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_data 表数据初始化（表已存在 34 条记录）
+2026-07-31 09:42:42.667 | WARNING  | app.scripts.initialize:__init_data:85 - ⚠️  跳过 sys_position 表，无初始化数据
+2026-07-31 09:42:42.668 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user 表数据初始化（表已存在 3 条记录）
+2026-07-31 09:42:42.668 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user_roles 表数据初始化（表已存在 1 条记录）
+2026-07-31 09:42:42.669 | INFO     | app.scripts.init_app:lifespan:45 - ✅ mysql数据库初始化完成
+2026-07-31 09:42:42.670 | INFO     | app.scripts.init_app:lifespan:49 - ✅ 全局事件模块加载完成
+2026-07-31 09:42:42.850 | INFO     | app.scripts.init_app:lifespan:51 - ✅ Redis系统配置初始化完成
+2026-07-31 09:42:42.865 | INFO     | app.scripts.init_app:lifespan:53 - ✅ Redis数据字典初始化完成
+2026-07-31 09:42:42.871 | INFO     | app.api.v1.module_system.tenant.service:init_tenant_config_cache:550 - ✅ 租户[系统租户](id=1) 12 条配置已缓存到 Redis
+2026-07-31 09:42:42.872 | INFO     | app.scripts.init_app:lifespan:55 - ✅ Redis租户配置初始化完成
+2026-07-31 09:42:42.877 | INFO     | apscheduler.schedulers.base:start:214 - Scheduler started
+2026-07-31 09:42:42.877 | INFO     | app.scripts.init_app:lifespan:57 - ✅ 定时任务调度器初始化完成
+2026-07-31 09:42:42.881 | INFO     | app.scripts.init_app:lifespan:64 - ✅ 请求限流器初始化完成
+2026-07-31 09:52:25.567 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/user/current/info
+2026-07-31 09:52:25.620 | INFO     | app.api.v1.module_system.user.controller:get_current_user_info_controller:52 - 获取当前用户信息成功 | cid=87376de0
+2026-07-31 09:52:25.628 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 61.62ms
+2026-07-31 09:52:26.230 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/param/info
+2026-07-31 09:52:26.231 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/notice/panel
+2026-07-31 09:52:26.232 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 09:52:26.239 | INFO     | app.api.v1.module_system.params.controller:get_init_obj_controller:264 - 获取初始化缓存参数成功 [{'id': 4, 'uuid': '5de68f2c-7c66-46dc-aaee-6c2bc8b8c3e7', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '访问IP黑名单', 'config_key': 'ip_black_list', 'config_value': '[]', 'config_type': True}, {'id': 2, 'uuid': '3780f1e4-237a-4db5-955e-29527ffaecca', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示访问IP白名单', 'config_key': 'ip_white_list', 'config_value': '["127.0.0.1"]', 'config_type': True}, {'id': 3, 'uuid': '035d5d6d-7a55-4ed4-91c9-bfd114ea50ea', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '接口白名单', 'config_key': 'white_api_list_path', 'config_value': '["/api/v1/system/auth/login", "/api/v1/system/auth/token/refresh", "/api/v1/system/auth/captcha/get", "/api/v1/system/auth/logout", "/api/v1/system/config/info", "/api/v1/system/user/current/info", "/api/v1/system/notice/available", "/api/v1/system/auth/auto-login/users", "/api/v1/system/auth/auto-login/token", "/api/v1/system/auth/auto-login", "/api/v1/bailian/open/ask"]', 'config_type': True}, {'id': 5, 'uuid': '0a8520e3-22ec-4aef-ad45-133166de21d0', 'status': '0', 'description': None, 'created_time': '2026-07-31 09:42:37', 'updated_time': '2026-07-31 09:42:37', 'is_deleted': False, 'deleted_time': None, 'config_name': '调度器状态', 'config_key': 'scheduler_status', 'config_value': 'stopped', 'config_type': True}, {'id': 1, 'uuid': 'd3a2c57a-6006-463f-b766-b8d795977f6c', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示模式启用', 'config_key': 'demo_enable', 'config_value': 'false', 'config_type': True}] | cid=286d809f
+2026-07-31 09:52:26.243 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 13.04ms
+2026-07-31 09:52:26.291 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 58.87ms
+2026-07-31 09:52:26.303 | WARNING  | app.api.v1.module_system.notice.service:get_panel_data_service:303 - 获取面板消息数据失败（操作日志表可能不存在），已跳过 | cid=222647b6
+2026-07-31 09:52:26.305 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 75.42ms
+2026-07-31 09:52:26.342 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/tenant/1/config/info
+2026-07-31 09:52:26.349 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 7.01ms
+2026-07-31 10:14:00.597 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 10:14:00.775 | INFO     | httpx._client:_send_single_request:1786 - HTTP Request: POST https://xcx.xynetweb.com/service-app/jqrWrd/querySpkc "HTTP/1.1 200 " | cid=b60d91de
+2026-07-31 10:14:00.783 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 186.82ms
+2026-07-31 10:14:05.053 | INFO     | app.scripts.init_app:lifespan:87 - ✅ 定时任务调度器已关闭
+2026-07-31 10:14:05.054 | INFO     | apscheduler.schedulers.base:shutdown:245 - Scheduler has been shut down
+2026-07-31 10:14:05.054 | INFO     | app.core.ap_scheduler:_handle_scheduler_shutdown:369 - 调度器已关闭
+2026-07-31 10:14:05.058 | INFO     | app.scripts.init_app:lifespan:89 - ✅ 请求限制器已关闭
+2026-07-31 10:14:05.059 | INFO     | app.core.database:redis_connect:176 - ✅️ Redis连接已关闭
+2026-07-31 10:14:05.059 | INFO     | app.scripts.init_app:lifespan:91 - ✅ 全局事件模块卸载完成
+2026-07-31 10:14:05.059 | INFO     | app.scripts.init_app:lifespan:96 - ✅ 百炼 HTTP 连接池已关闭
+2026-07-31 10:14:05.597 | INFO     | uvicorn.supervisors.basereload:shutdown:111 - Stopping reloader process [32620]
+2026-07-31 10:14:07.629 | INFO     | uvicorn.config:__init__:317 - Will watch for changes in these directories: ['D:\\Desktop\\FastapiAdmin-master\\backend']
+2026-07-31 10:14:07.632 | INFO     | uvicorn.config:bind_socket:523 - Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
+2026-07-31 10:14:07.632 | INFO     | uvicorn.supervisors.basereload:startup:79 - Started reloader process [22304] using StatReload
+2026-07-31 10:14:11.073 | INFO     | app.core.discover:get_dynamic_router:69 - 🚀 开始动态路由发现与注册
+2026-07-31 10:14:12.474 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /ai (子路由数: 6)
+2026-07-31 10:14:12.487 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /bailian (子路由数: 17)
+2026-07-31 10:14:12.504 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /example (子路由数: 18)
+2026-07-31 10:14:12.513 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /generator (子路由数: 12)
+2026-07-31 10:14:12.538 | INFO     | app.core.discover:get_dynamic_router:159 - ✅️ 注册容器: /task (子路由数: 37)
+2026-07-31 10:14:12.538 | INFO     | app.core.discover:get_dynamic_router:161 - ✅️ 动态路由发现完成: 共 5 个容器前缀
+2026-07-31 10:14:12.612 | INFO     | app.scripts.init_app:register_routers:183 - ✅ Prometheus Metrics 端点已启用 (/metrics)
+2026-07-31 10:14:12.642 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant 表数据初始化（表已存在 1 条记录）
+2026-07-31 10:14:12.644 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_tenant_config 表数据初始化（表已存在 12 条记录）
+2026-07-31 10:14:12.645 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_menu 表数据初始化（表已存在 227 条记录）
+2026-07-31 10:14:12.646 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_param 表数据初始化（表已存在 5 条记录）
+2026-07-31 10:14:12.647 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dept 表数据初始化（表已存在 1 条记录）
+2026-07-31 10:14:12.648 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_role 表数据初始化（表已存在 1 条记录）
+2026-07-31 10:14:12.648 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_type 表数据初始化（表已存在 10 条记录）
+2026-07-31 10:14:12.649 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_dict_data 表数据初始化（表已存在 34 条记录）
+2026-07-31 10:14:12.651 | WARNING  | app.scripts.initialize:__init_data:85 - ⚠️  跳过 sys_position 表，无初始化数据
+2026-07-31 10:14:12.652 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user 表数据初始化（表已存在 3 条记录）
+2026-07-31 10:14:12.654 | WARNING  | app.scripts.initialize:__init_data:78 - ⚠️  跳过 sys_user_roles 表数据初始化（表已存在 1 条记录）
+2026-07-31 10:14:12.654 | INFO     | app.scripts.init_app:lifespan:45 - ✅ mysql数据库初始化完成
+2026-07-31 10:14:12.655 | INFO     | app.scripts.init_app:lifespan:49 - ✅ 全局事件模块加载完成
+2026-07-31 10:14:12.833 | INFO     | app.scripts.init_app:lifespan:51 - ✅ Redis系统配置初始化完成
+2026-07-31 10:14:12.846 | INFO     | app.scripts.init_app:lifespan:53 - ✅ Redis数据字典初始化完成
+2026-07-31 10:14:12.852 | INFO     | app.api.v1.module_system.tenant.service:init_tenant_config_cache:550 - ✅ 租户[系统租户](id=1) 12 条配置已缓存到 Redis
+2026-07-31 10:14:12.853 | INFO     | app.scripts.init_app:lifespan:55 - ✅ Redis租户配置初始化完成
+2026-07-31 10:14:12.857 | INFO     | apscheduler.schedulers.base:start:214 - Scheduler started
+2026-07-31 10:14:12.858 | INFO     | app.scripts.init_app:lifespan:57 - ✅ 定时任务调度器初始化完成
+2026-07-31 10:14:12.862 | INFO     | app.scripts.init_app:lifespan:64 - ✅ 请求限流器初始化完成
+2026-07-31 10:14:29.650 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/user/current/info
+2026-07-31 10:14:29.699 | INFO     | app.api.v1.module_system.user.controller:get_current_user_info_controller:52 - 获取当前用户信息成功 | cid=77a01cad
+2026-07-31 10:14:29.705 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 55.58ms
+2026-07-31 10:14:30.167 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/param/info
+2026-07-31 10:14:30.168 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/notice/panel
+2026-07-31 10:14:30.169 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 10:14:30.176 | INFO     | app.api.v1.module_system.params.controller:get_init_obj_controller:264 - 获取初始化缓存参数成功 [{'id': 4, 'uuid': '5de68f2c-7c66-46dc-aaee-6c2bc8b8c3e7', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '访问IP黑名单', 'config_key': 'ip_black_list', 'config_value': '[]', 'config_type': True}, {'id': 2, 'uuid': '3780f1e4-237a-4db5-955e-29527ffaecca', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示访问IP白名单', 'config_key': 'ip_white_list', 'config_value': '["127.0.0.1"]', 'config_type': True}, {'id': 3, 'uuid': '035d5d6d-7a55-4ed4-91c9-bfd114ea50ea', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '接口白名单', 'config_key': 'white_api_list_path', 'config_value': '["/api/v1/system/auth/login", "/api/v1/system/auth/token/refresh", "/api/v1/system/auth/captcha/get", "/api/v1/system/auth/logout", "/api/v1/system/config/info", "/api/v1/system/user/current/info", "/api/v1/system/notice/available", "/api/v1/system/auth/auto-login/users", "/api/v1/system/auth/auto-login/token", "/api/v1/system/auth/auto-login", "/api/v1/bailian/open/ask"]', 'config_type': True}, {'id': 5, 'uuid': '0a8520e3-22ec-4aef-ad45-133166de21d0', 'status': '0', 'description': None, 'created_time': '2026-07-31 09:42:37', 'updated_time': '2026-07-31 09:42:37', 'is_deleted': False, 'deleted_time': None, 'config_name': '调度器状态', 'config_key': 'scheduler_status', 'config_value': 'stopped', 'config_type': True}, {'id': 1, 'uuid': 'd3a2c57a-6006-463f-b766-b8d795977f6c', 'status': '0', 'description': '初始化数据', 'created_time': '2026-07-31 09:19:31', 'updated_time': '2026-07-31 09:19:31', 'is_deleted': False, 'deleted_time': None, 'config_name': '演示模式启用', 'config_key': 'demo_enable', 'config_value': 'false', 'config_type': True}] | cid=18ef0c00
+2026-07-31 10:14:30.179 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 12.52ms
+2026-07-31 10:14:30.224 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 55.63ms
+2026-07-31 10:14:30.237 | WARNING  | app.api.v1.module_system.notice.service:get_panel_data_service:303 - 获取面板消息数据失败（操作日志表可能不存在），已跳过 | cid=47e746c8
+2026-07-31 10:14:30.239 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 71.66ms
+2026-07-31 10:14:30.293 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/tenant/1/config/info
+2026-07-31 10:14:30.297 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 4.53ms
+2026-07-31 10:14:35.987 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/2
+2026-07-31 10:14:36.002 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 15.54ms
+2026-07-31 10:14:42.039 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: DELETE,请求路径: /api/v1/relay/config/delete
+2026-07-31 10:14:42.054 | INFO     | app.api.v1.module_relay.controller:delete_config:120 - 删除接口配置成功：[2] | cid=32fdac16
+2026-07-31 10:14:42.069 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 30.56ms
+2026-07-31 10:14:42.090 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 10:14:42.107 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 17.04ms
+2026-07-31 10:14:54.585 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/config/create
+2026-07-31 10:14:54.603 | INFO     | app.api.v1.module_relay.controller:create_config:89 - 创建接口配置成功：cs | cid=aa9ae40c
+2026-07-31 10:14:54.615 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 31.39ms
+2026-07-31 10:14:54.635 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/list
+2026-07-31 10:14:54.651 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 15.51ms
+2026-07-31 10:14:57.504 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/relay/config/detail/3
+2026-07-31 10:14:57.519 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 14.53ms
+2026-07-31 10:15:41.616 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 10:15:41.799 | INFO     | httpx._client:_send_single_request:1786 - HTTP Request: POST https://xcx.xynetweb.com/service-app/jqrWrd/querySpkc "HTTP/1.1 200 " | cid=999b613d
+2026-07-31 10:15:41.811 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 194.88ms
+2026-07-31 10:15:47.692 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
+2026-07-31 10:15:47.698 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 401, 响应内容长度: 0, 处理时间: 6.01ms

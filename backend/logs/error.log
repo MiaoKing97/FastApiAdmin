@@ -1,0 +1,2004 @@
+2026-06-08 17:44:42.292 | ERROR    | app.core.discover:get_dynamic_router:147 - ❌ 处理模块失败: app.plugin.module_task.workflow.definition.controller
+   无法解析模块（ModuleNotFoundError: pydantic_settings.exceptions）。常见原因：① 从 app.plugin 到 controller 的某级目录缺少 __init__.py；② 目录名不是合法 Python 标识符（禁用连字符、空格、中文等）；③ 磁盘路径与 import 路径不一致（大小写、子目录名拼写）。
+   异常: No module named 'pydantic_settings.exceptions'
+2026-06-08 17:44:42.606 | ERROR    | app.scripts.initialize:__init_create_table:57 - ❌️ 数据库表结构初始化失败: (asyncmy.errors.OperationalError) (1045, "Access denied for user 'root'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-08 17:44:42.607 | ERROR    | app.scripts.init_app:lifespan:80 - ❌ 应用初始化失败: (asyncmy.errors.OperationalError) (1045, "Access denied for user 'root'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-08 17:44:42.650 | ERROR    | logging:callHandlers:1737 - Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 143, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 3309, in raw_connection
+    return self.pool.connect()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 447, in connect
+    return _ConnectionFairy._checkout(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 1264, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 711, in checkout
+    rec = pool._do_get()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\impl.py", line 177, in _do_get
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\impl.py", line 175, in _do_get
+    return self._create_connection()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 388, in _create_connection
+    return _ConnectionRecord(self)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 673, in __init__
+    self.__connect()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 899, in __connect
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 895, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\create.py", line 661, in connect
+    return dialect.connect(*cargs, **cparams)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\default.py", line 630, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\dialects\mysql\asyncmy.py", line 171, in connect
+    await_only(creator_fn(*arg, **kw)),
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+            ^^^^^^^^^^^^
+  File "asyncmy/connection.pyx", line 1349, in _connect
+    await conn.connect()
+  File "asyncmy/connection.pyx", line 600, in connect
+    raise e
+  File "asyncmy/connection.pyx", line 578, in asyncmy.connection.Connection.connect
+    await self._request_authentication()
+  File "asyncmy/connection.pyx", line 855, in _request_authentication
+    auth_packet = await auth.caching_sha2_password_auth(self, auth_packet)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\asyncmy\auth.py", line 246, in caching_sha2_password_auth
+    pkt = await _roundtrip(conn, data)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\asyncmy\auth.py", line 116, in _roundtrip
+    pkt = await conn.read_packet()
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy/connection.pyx", line 650, in read_packet
+    packet.raise_for_error()
+  File "asyncmy/protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+    cpdef raise_for_error(self):
+  File "asyncmy/protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+    errors.raise_mysql_exception(self._data)
+  File "asyncmy/errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+    cpdef raise_mysql_exception(bytes data):
+  File "asyncmy/errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+    raise error_class(errno, err_val)
+asyncmy.errors.OperationalError: (1045, "Access denied for user 'root'@'localhost' (using password: YES)")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 44, in lifespan
+    await InitializeData().init_db()
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\initialize.py", line 194, in init_db
+    await self.__init_create_table()
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\initialize.py", line 52, in __init_create_table
+    await create_tables()
+  File "E:\项目\FastapiAdmin-master\backend\app\core\database.py", line 120, in create_tables
+    async with async_engine.begin() as coon:
+               ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\ext\asyncio\engine.py", line 1068, in begin
+    async with conn:
+               ^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\ext\asyncio\base.py", line 121, in __aenter__
+    return await self.start(is_ctxmanager=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\ext\asyncio\engine.py", line 275, in start
+    await greenlet_spawn(self.sync_engine.connect)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 201, in greenlet_spawn
+    result = context.throw(*sys.exc_info())
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 3285, in connect
+    return self._connection_cls(self)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 145, in __init__
+    Connection._handle_dbapi_exception_noconnection(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        err, dialect, engine
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 2448, in _handle_dbapi_exception_noconnection
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 143, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 3309, in raw_connection
+    return self.pool.connect()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 447, in connect
+    return _ConnectionFairy._checkout(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 1264, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 711, in checkout
+    rec = pool._do_get()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\impl.py", line 177, in _do_get
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\impl.py", line 175, in _do_get
+    return self._create_connection()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 388, in _create_connection
+    return _ConnectionRecord(self)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 673, in __init__
+    self.__connect()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 899, in __connect
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 895, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\create.py", line 661, in connect
+    return dialect.connect(*cargs, **cparams)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\default.py", line 630, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\dialects\mysql\asyncmy.py", line 171, in connect
+    await_only(creator_fn(*arg, **kw)),
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+            ^^^^^^^^^^^^
+  File "asyncmy/connection.pyx", line 1349, in _connect
+  File "asyncmy/connection.pyx", line 600, in connect
+    raise e
+  File "asyncmy/connection.pyx", line 578, in asyncmy.connection.Connection.connect
+    await self._request_authentication()
+  File "asyncmy/connection.pyx", line 855, in _request_authentication
+    auth_packet = await auth.caching_sha2_password_auth(self, auth_packet)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\asyncmy\auth.py", line 246, in caching_sha2_password_auth
+    pkt = await _roundtrip(conn, data)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\asyncmy\auth.py", line 116, in _roundtrip
+    pkt = await conn.read_packet()
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncmy/connection.pyx", line 650, in read_packet
+    packet.raise_for_error()
+  File "asyncmy/protocol.pyx", line 190, in asyncmy.protocol.MysqlPacket.raise_for_error
+  File "asyncmy/protocol.pyx", line 194, in asyncmy.protocol.MysqlPacket.raise_for_error
+    errors.raise_mysql_exception(self._data)
+  File "asyncmy/errors.pyx", line 128, in asyncmy.errors.raise_mysql_exception
+  File "asyncmy/errors.pyx", line 137, in asyncmy.errors.raise_mysql_exception
+    raise error_class(errno, err_val)
+sqlalchemy.exc.OperationalError: (asyncmy.errors.OperationalError) (1045, "Access denied for user 'root'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\starlette\routing.py", line 693, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 81, in lifespan
+    raise SystemExit(1)
+SystemExit: 1
+
+2026-06-08 17:44:42.652 | ERROR    | logging:callHandlers:1737 - Application startup failed. Exiting.
+2026-06-09 08:47:34.566 | ERROR    | app.core.database:redis_connect:166 - ❌ 数据库 Redis 认证失败: invalid password
+2026-06-09 08:47:34.568 | ERROR    | app.scripts.init_app:lifespan:80 - ❌ 应用初始化失败: invalid password
+2026-06-09 08:47:34.642 | ERROR    | logging:callHandlers:1737 - Traceback (most recent call last):
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 46, in lifespan
+    await import_modules_async(
+        modules=settings.EVENT_LIST, desc="全局事件", app=app, status=True
+    )
+  File "E:\项目\FastapiAdmin-master\backend\app\utils\common_util.py", line 61, in import_modules_async
+    await getattr(module_obj, module_name)(**kwargs)
+  File "E:\项目\FastapiAdmin-master\backend\app\core\database.py", line 163, in redis_connect
+    if await rd.ping():  # pyright: ignore[reportGeneralTypeIssues]
+       ^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\client.py", line 720, in execute_command
+    conn = self.connection or await pool.get_connection()
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 1198, in get_connection
+    await self.ensure_connection(connection)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 1231, in ensure_connection
+    await connection.connect()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 298, in connect
+    await self.connect_check_health(check_health=True)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 324, in connect_check_health
+    await self.on_connect_check_health(check_health=check_health)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 410, in on_connect_check_health
+    auth_response = await self.read_response()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 599, in read_response
+    response = await self._parser.read_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        disable_decoding=disable_decoding
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\_parsers\resp2.py", line 82, in read_response
+    response = await self._read_response(disable_decoding=disable_decoding)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\_parsers\resp2.py", line 102, in _read_response
+    raise error
+redis.exceptions.AuthenticationError: invalid password
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\starlette\routing.py", line 693, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 81, in lifespan
+    raise SystemExit(1)
+SystemExit: 1
+
+2026-06-09 08:47:34.644 | ERROR    | logging:callHandlers:1737 - Application startup failed. Exiting.
+2026-06-09 11:29:00.597 | ERROR    | app.core.database:redis_connect:166 - ❌ 数据库 Redis 认证失败: invalid password
+2026-06-09 11:29:00.600 | ERROR    | app.scripts.init_app:lifespan:80 - ❌ 应用初始化失败: invalid password
+2026-06-09 11:29:00.674 | ERROR    | logging:callHandlers:1737 - Traceback (most recent call last):
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 46, in lifespan
+    await import_modules_async(
+        modules=settings.EVENT_LIST, desc="全局事件", app=app, status=True
+    )
+  File "E:\项目\FastapiAdmin-master\backend\app\utils\common_util.py", line 61, in import_modules_async
+    await getattr(module_obj, module_name)(**kwargs)
+  File "E:\项目\FastapiAdmin-master\backend\app\core\database.py", line 163, in redis_connect
+    if await rd.ping():  # pyright: ignore[reportGeneralTypeIssues]
+       ^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\client.py", line 720, in execute_command
+    conn = self.connection or await pool.get_connection()
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 1198, in get_connection
+    await self.ensure_connection(connection)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 1231, in ensure_connection
+    await connection.connect()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 298, in connect
+    await self.connect_check_health(check_health=True)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 324, in connect_check_health
+    await self.on_connect_check_health(check_health=check_health)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 410, in on_connect_check_health
+    auth_response = await self.read_response()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 599, in read_response
+    response = await self._parser.read_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        disable_decoding=disable_decoding
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\_parsers\resp2.py", line 82, in read_response
+    response = await self._read_response(disable_decoding=disable_decoding)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\_parsers\resp2.py", line 102, in _read_response
+    raise error
+redis.exceptions.AuthenticationError: invalid password
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\starlette\routing.py", line 693, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 81, in lifespan
+    raise SystemExit(1)
+SystemExit: 1
+
+2026-06-09 11:29:00.675 | ERROR    | logging:callHandlers:1737 - Application startup failed. Exiting.
+2026-06-09 13:48:12.557 | ERROR    | app.core.database:redis_connect:166 - ❌ 数据库 Redis 认证失败: invalid password
+2026-06-09 13:48:12.557 | ERROR    | app.scripts.init_app:lifespan:80 - ❌ 应用初始化失败: invalid password
+2026-06-09 13:48:12.564 | ERROR    | logging:callHandlers:1737 - Traceback (most recent call last):
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 46, in lifespan
+    await import_modules_async(
+        modules=settings.EVENT_LIST, desc="全局事件", app=app, status=True
+    )
+  File "E:\项目\FastapiAdmin-master\backend\app\utils\common_util.py", line 61, in import_modules_async
+    await getattr(module_obj, module_name)(**kwargs)
+  File "E:\项目\FastapiAdmin-master\backend\app\core\database.py", line 163, in redis_connect
+    if await rd.ping():  # pyright: ignore[reportGeneralTypeIssues]
+       ^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\client.py", line 720, in execute_command
+    conn = self.connection or await pool.get_connection()
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 1198, in get_connection
+    await self.ensure_connection(connection)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 1231, in ensure_connection
+    await connection.connect()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 298, in connect
+    await self.connect_check_health(check_health=True)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 324, in connect_check_health
+    await self.on_connect_check_health(check_health=check_health)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 410, in on_connect_check_health
+    auth_response = await self.read_response()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 599, in read_response
+    response = await self._parser.read_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        disable_decoding=disable_decoding
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\_parsers\resp2.py", line 82, in read_response
+    response = await self._read_response(disable_decoding=disable_decoding)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\_parsers\resp2.py", line 102, in _read_response
+    raise error
+redis.exceptions.AuthenticationError: invalid password
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\starlette\routing.py", line 693, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 81, in lifespan
+    raise SystemExit(1)
+SystemExit: 1
+
+2026-06-09 13:48:12.564 | ERROR    | logging:callHandlers:1737 - Application startup failed. Exiting.
+2026-06-09 13:53:35.872 | ERROR    | app.core.database:redis_connect:166 - ❌ 数据库 Redis 认证失败: invalid password
+2026-06-09 13:53:35.872 | ERROR    | app.scripts.init_app:lifespan:80 - ❌ 应用初始化失败: invalid password
+2026-06-09 13:53:35.879 | ERROR    | logging:callHandlers:1737 - Traceback (most recent call last):
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 46, in lifespan
+    await import_modules_async(
+        modules=settings.EVENT_LIST, desc="全局事件", app=app, status=True
+    )
+  File "E:\项目\FastapiAdmin-master\backend\app\utils\common_util.py", line 61, in import_modules_async
+    await getattr(module_obj, module_name)(**kwargs)
+  File "E:\项目\FastapiAdmin-master\backend\app\core\database.py", line 163, in redis_connect
+    if await rd.ping():  # pyright: ignore[reportGeneralTypeIssues]
+       ^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\client.py", line 720, in execute_command
+    conn = self.connection or await pool.get_connection()
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 1198, in get_connection
+    await self.ensure_connection(connection)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 1231, in ensure_connection
+    await connection.connect()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 298, in connect
+    await self.connect_check_health(check_health=True)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 324, in connect_check_health
+    await self.on_connect_check_health(check_health=check_health)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 410, in on_connect_check_health
+    auth_response = await self.read_response()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 599, in read_response
+    response = await self._parser.read_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        disable_decoding=disable_decoding
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\_parsers\resp2.py", line 82, in read_response
+    response = await self._read_response(disable_decoding=disable_decoding)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\_parsers\resp2.py", line 102, in _read_response
+    raise error
+redis.exceptions.AuthenticationError: invalid password
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\starlette\routing.py", line 693, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 81, in lifespan
+    raise SystemExit(1)
+SystemExit: 1
+
+2026-06-09 13:53:35.880 | ERROR    | logging:callHandlers:1737 - Application startup failed. Exiting.
+2026-06-09 13:56:25.883 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/task/workflow/definition/list | 状态码: 404 | 错误信息: Not Found | cid=420b28d4
+2026-06-09 14:07:35.778 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/task/workflow/definition/list | 状态码: 404 | 错误信息: Not Found | cid=f7d62f98
+2026-06-09 14:09:36.684 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/task/workflow/definition/list | 状态码: 404 | 错误信息: Not Found | cid=9d60300e
+2026-06-09 14:24:03.332 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/task/workflow/definition/list | 状态码: 404 | 错误信息: Not Found | cid=7477c8ae
+2026-06-09 14:24:08.159 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/task/workflow/definition/list | 状态码: 404 | 错误信息: Not Found | cid=7ab40754
+2026-06-09 14:24:23.459 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/task/workflow/definition/list | 状态码: 404 | 错误信息: Not Found | cid=a2123b90
+2026-06-09 14:24:38.360 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/task/workflow/definition/list | 状态码: 404 | 错误信息: Not Found | cid=7d2bf3a7
+2026-06-09 14:42:29.902 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET / | 状态码: 404 | 错误信息: Not Found | cid=bcc9accc
+2026-06-09 14:42:30.026 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /favicon.ico | 状态码: 404 | 错误信息: Not Found | cid=7b98464f
+2026-06-09 14:42:37.762 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET / | 状态码: 404 | 错误信息: Not Found | cid=b9dafa1f
+2026-06-09 14:44:25.877 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /static/swagger/swagger-ui/swagger-ui.css | 状态码: 404 | 错误信息: Not Found | cid=06fd5b1d
+2026-06-09 14:44:25.878 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /static/swagger/swagger-ui/swagger-ui-bundle.js | 状态码: 404 | 错误信息: Not Found | cid=5abb55a5
+2026-06-09 14:44:25.902 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /static/image/favicon.ico | 状态码: 404 | 错误信息: Not Found | cid=265b0a90
+2026-06-09 14:44:44.522 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /static/swagger/swagger-ui/swagger-ui-bundle.js | 状态码: 404 | 错误信息: Not Found | cid=71fca8a8
+2026-06-09 14:44:44.523 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /static/swagger/swagger-ui/swagger-ui.css | 状态码: 404 | 错误信息: Not Found | cid=6ad5b6d5
+2026-06-09 14:45:18.384 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /static/swagger/swagger-ui/swagger-ui.css | 状态码: 404 | 错误信息: Not Found | cid=a50efc61
+2026-06-09 14:45:18.385 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /static/swagger/swagger-ui/swagger-ui-bundle.js | 状态码: 404 | 错误信息: Not Found | cid=e69f3339
+2026-06-09 14:45:18.883 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /static/swagger/swagger-ui/swagger-ui.css | 状态码: 404 | 错误信息: Not Found | cid=dfee5e30
+2026-06-09 14:45:18.884 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /static/swagger/swagger-ui/swagger-ui-bundle.js | 状态码: 404 | 错误信息: Not Found | cid=fca7be76
+2026-06-09 14:47:48.277 | ERROR    | app.scripts.initialize:__init_create_table:57 - ❌️ 数据库表结构初始化失败: 'latin-1' codec can't encode characters in position 0-6: ordinal not in range(256)
+2026-06-09 14:47:48.277 | ERROR    | app.scripts.init_app:lifespan:80 - ❌ 应用初始化失败: 'latin-1' codec can't encode characters in position 0-6: ordinal not in range(256)
+2026-06-09 14:47:48.467 | ERROR    | logging:callHandlers:1737 - Traceback (most recent call last):
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 44, in lifespan
+    await InitializeData().init_db()
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\initialize.py", line 194, in init_db
+    await self.__init_create_table()
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\initialize.py", line 52, in __init_create_table
+    await create_tables()
+  File "E:\项目\FastapiAdmin-master\backend\app\core\database.py", line 120, in create_tables
+    async with async_engine.begin() as coon:
+               ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\ext\asyncio\engine.py", line 1068, in begin
+    async with conn:
+               ^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\ext\asyncio\base.py", line 121, in __aenter__
+    return await self.start(is_ctxmanager=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\ext\asyncio\engine.py", line 275, in start
+    await greenlet_spawn(self.sync_engine.connect)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 201, in greenlet_spawn
+    result = context.throw(*sys.exc_info())
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 3285, in connect
+    return self._connection_cls(self)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 143, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 3309, in raw_connection
+    return self.pool.connect()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 447, in connect
+    return _ConnectionFairy._checkout(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 1264, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 711, in checkout
+    rec = pool._do_get()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\impl.py", line 177, in _do_get
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\impl.py", line 175, in _do_get
+    return self._create_connection()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 388, in _create_connection
+    return _ConnectionRecord(self)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 673, in __init__
+    self.__connect()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 899, in __connect
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 895, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\create.py", line 661, in connect
+    return dialect.connect(*cargs, **cparams)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\default.py", line 630, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\dialects\mysql\asyncmy.py", line 171, in connect
+    await_only(creator_fn(*arg, **kw)),
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+            ^^^^^^^^^^^^
+  File "asyncmy/connection.pyx", line 1346, in _connect
+  File "asyncmy/connection.pyx", line 246, in asyncmy.connection.Connection.__init__
+    self._password = self._password.encode("latin1")
+UnicodeEncodeError: 'latin-1' codec can't encode characters in position 0-6: ordinal not in range(256)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\starlette\routing.py", line 693, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 81, in lifespan
+    raise SystemExit(1)
+SystemExit: 1
+
+2026-06-09 14:47:48.468 | ERROR    | logging:callHandlers:1737 - Application startup failed. Exiting.
+2026-06-09 14:49:10.511 | ERROR    | app.scripts.initialize:__init_create_table:57 - ❌️ 数据库表结构初始化失败: 'latin-1' codec can't encode characters in position 0-6: ordinal not in range(256)
+2026-06-09 14:49:10.511 | ERROR    | app.scripts.init_app:lifespan:80 - ❌ 应用初始化失败: 'latin-1' codec can't encode characters in position 0-6: ordinal not in range(256)
+2026-06-09 14:49:10.520 | ERROR    | logging:callHandlers:1737 - Traceback (most recent call last):
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 44, in lifespan
+    await InitializeData().init_db()
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\initialize.py", line 194, in init_db
+    await self.__init_create_table()
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\initialize.py", line 52, in __init_create_table
+    await create_tables()
+  File "E:\项目\FastapiAdmin-master\backend\app\core\database.py", line 120, in create_tables
+    async with async_engine.begin() as coon:
+               ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\ext\asyncio\engine.py", line 1068, in begin
+    async with conn:
+               ^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\ext\asyncio\base.py", line 121, in __aenter__
+    return await self.start(is_ctxmanager=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\ext\asyncio\engine.py", line 275, in start
+    await greenlet_spawn(self.sync_engine.connect)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 201, in greenlet_spawn
+    result = context.throw(*sys.exc_info())
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 3285, in connect
+    return self._connection_cls(self)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 143, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 3309, in raw_connection
+    return self.pool.connect()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 447, in connect
+    return _ConnectionFairy._checkout(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 1264, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 711, in checkout
+    rec = pool._do_get()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\impl.py", line 177, in _do_get
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\impl.py", line 175, in _do_get
+    return self._create_connection()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 388, in _create_connection
+    return _ConnectionRecord(self)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 673, in __init__
+    self.__connect()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 899, in __connect
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 895, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\create.py", line 661, in connect
+    return dialect.connect(*cargs, **cparams)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\default.py", line 630, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\dialects\mysql\asyncmy.py", line 171, in connect
+    await_only(creator_fn(*arg, **kw)),
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+            ^^^^^^^^^^^^
+  File "asyncmy/connection.pyx", line 1346, in _connect
+  File "asyncmy/connection.pyx", line 246, in asyncmy.connection.Connection.__init__
+    self._password = self._password.encode("latin1")
+UnicodeEncodeError: 'latin-1' codec can't encode characters in position 0-6: ordinal not in range(256)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\starlette\routing.py", line 693, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 81, in lifespan
+    raise SystemExit(1)
+SystemExit: 1
+
+2026-06-09 14:49:10.521 | ERROR    | logging:callHandlers:1737 - Application startup failed. Exiting.
+2026-06-09 14:49:42.451 | ERROR    | app.scripts.initialize:__init_create_table:57 - ❌️ 数据库表结构初始化失败: 'latin-1' codec can't encode characters in position 0-6: ordinal not in range(256)
+2026-06-09 14:49:42.452 | ERROR    | app.scripts.init_app:lifespan:80 - ❌ 应用初始化失败: 'latin-1' codec can't encode characters in position 0-6: ordinal not in range(256)
+2026-06-09 14:49:42.460 | ERROR    | logging:callHandlers:1737 - Traceback (most recent call last):
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 44, in lifespan
+    await InitializeData().init_db()
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\initialize.py", line 194, in init_db
+    await self.__init_create_table()
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\initialize.py", line 52, in __init_create_table
+    await create_tables()
+  File "E:\项目\FastapiAdmin-master\backend\app\core\database.py", line 120, in create_tables
+    async with async_engine.begin() as coon:
+               ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\ext\asyncio\engine.py", line 1068, in begin
+    async with conn:
+               ^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\ext\asyncio\base.py", line 121, in __aenter__
+    return await self.start(is_ctxmanager=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\ext\asyncio\engine.py", line 275, in start
+    await greenlet_spawn(self.sync_engine.connect)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 201, in greenlet_spawn
+    result = context.throw(*sys.exc_info())
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 3285, in connect
+    return self._connection_cls(self)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 143, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 3309, in raw_connection
+    return self.pool.connect()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 447, in connect
+    return _ConnectionFairy._checkout(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 1264, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 711, in checkout
+    rec = pool._do_get()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\impl.py", line 177, in _do_get
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\impl.py", line 175, in _do_get
+    return self._create_connection()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 388, in _create_connection
+    return _ConnectionRecord(self)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 673, in __init__
+    self.__connect()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 899, in __connect
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 895, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\create.py", line 661, in connect
+    return dialect.connect(*cargs, **cparams)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\default.py", line 630, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\dialects\mysql\asyncmy.py", line 171, in connect
+    await_only(creator_fn(*arg, **kw)),
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+            ^^^^^^^^^^^^
+  File "asyncmy/connection.pyx", line 1346, in _connect
+  File "asyncmy/connection.pyx", line 246, in asyncmy.connection.Connection.__init__
+    self._password = self._password.encode("latin1")
+UnicodeEncodeError: 'latin-1' codec can't encode characters in position 0-6: ordinal not in range(256)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\starlette\routing.py", line 693, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 81, in lifespan
+    raise SystemExit(1)
+SystemExit: 1
+
+2026-06-09 14:49:42.462 | ERROR    | logging:callHandlers:1737 - Application startup failed. Exiting.
+2026-06-09 14:50:12.449 | ERROR    | app.scripts.initialize:__init_create_table:57 - ❌️ 数据库表结构初始化失败: 'latin-1' codec can't encode characters in position 0-6: ordinal not in range(256)
+2026-06-09 14:50:12.450 | ERROR    | app.scripts.init_app:lifespan:80 - ❌ 应用初始化失败: 'latin-1' codec can't encode characters in position 0-6: ordinal not in range(256)
+2026-06-09 14:50:12.459 | ERROR    | logging:callHandlers:1737 - Traceback (most recent call last):
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 44, in lifespan
+    await InitializeData().init_db()
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\initialize.py", line 194, in init_db
+    await self.__init_create_table()
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\initialize.py", line 52, in __init_create_table
+    await create_tables()
+  File "E:\项目\FastapiAdmin-master\backend\app\core\database.py", line 120, in create_tables
+    async with async_engine.begin() as coon:
+               ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\ext\asyncio\engine.py", line 1068, in begin
+    async with conn:
+               ^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\ext\asyncio\base.py", line 121, in __aenter__
+    return await self.start(is_ctxmanager=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\ext\asyncio\engine.py", line 275, in start
+    await greenlet_spawn(self.sync_engine.connect)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 201, in greenlet_spawn
+    result = context.throw(*sys.exc_info())
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 3285, in connect
+    return self._connection_cls(self)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 143, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\base.py", line 3309, in raw_connection
+    return self.pool.connect()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 447, in connect
+    return _ConnectionFairy._checkout(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 1264, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 711, in checkout
+    rec = pool._do_get()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\impl.py", line 177, in _do_get
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\impl.py", line 175, in _do_get
+    return self._create_connection()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 388, in _create_connection
+    return _ConnectionRecord(self)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 673, in __init__
+    self.__connect()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 899, in __connect
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\pool\base.py", line 895, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\create.py", line 661, in connect
+    return dialect.connect(*cargs, **cparams)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\engine\default.py", line 630, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\dialects\mysql\asyncmy.py", line 171, in connect
+    await_only(creator_fn(*arg, **kw)),
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\sqlalchemy\util\_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+            ^^^^^^^^^^^^
+  File "asyncmy/connection.pyx", line 1346, in _connect
+  File "asyncmy/connection.pyx", line 246, in asyncmy.connection.Connection.__init__
+    self._password = self._password.encode("latin1")
+UnicodeEncodeError: 'latin-1' codec can't encode characters in position 0-6: ordinal not in range(256)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\starlette\routing.py", line 693, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 81, in lifespan
+    raise SystemExit(1)
+SystemExit: 1
+
+2026-06-09 14:50:12.459 | ERROR    | logging:callHandlers:1737 - Application startup failed. Exiting.
+2026-06-09 14:51:52.881 | ERROR    | app.core.database:redis_connect:166 - ❌ 数据库 Redis 认证失败: Authentication required.
+2026-06-09 14:51:52.881 | ERROR    | app.scripts.init_app:lifespan:80 - ❌ 应用初始化失败: Authentication required.
+2026-06-09 14:51:52.895 | ERROR    | logging:callHandlers:1737 - Traceback (most recent call last):
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 46, in lifespan
+    await import_modules_async(
+        modules=settings.EVENT_LIST, desc="全局事件", app=app, status=True
+    )
+  File "E:\项目\FastapiAdmin-master\backend\app\utils\common_util.py", line 61, in import_modules_async
+    await getattr(module_obj, module_name)(**kwargs)
+  File "E:\项目\FastapiAdmin-master\backend\app\core\database.py", line 163, in redis_connect
+    if await rd.ping():  # pyright: ignore[reportGeneralTypeIssues]
+       ^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\client.py", line 720, in execute_command
+    conn = self.connection or await pool.get_connection()
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 1198, in get_connection
+    await self.ensure_connection(connection)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 1231, in ensure_connection
+    await connection.connect()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 298, in connect
+    await self.connect_check_health(check_health=True)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 324, in connect_check_health
+    await self.on_connect_check_health(check_health=check_health)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 449, in on_connect_check_health
+    await self.send_command(
+    ...<5 lines>...
+    )
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 567, in send_command
+    await self.send_packed_command(
+        self.pack_command(*args), check_health=kwargs.get("check_health", True)
+    )
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 530, in send_packed_command
+    await self.check_health()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 518, in check_health
+    await self.retry.call_with_retry(self._send_ping, self._ping_failed)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\retry.py", line 55, in call_with_retry
+    raise error
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\retry.py", line 50, in call_with_retry
+    return await do()
+           ^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 505, in _send_ping
+    if str_if_bytes(await self.read_response()) != "PONG":
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 599, in read_response
+    response = await self._parser.read_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        disable_decoding=disable_decoding
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\_parsers\resp2.py", line 82, in read_response
+    response = await self._read_response(disable_decoding=disable_decoding)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\_parsers\resp2.py", line 102, in _read_response
+    raise error
+redis.exceptions.AuthenticationError: Authentication required.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\starlette\routing.py", line 693, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 81, in lifespan
+    raise SystemExit(1)
+SystemExit: 1
+
+2026-06-09 14:51:52.896 | ERROR    | logging:callHandlers:1737 - Application startup failed. Exiting.
+2026-06-09 14:52:16.343 | ERROR    | app.core.database:redis_connect:166 - ❌ 数据库 Redis 认证失败: Authentication required.
+2026-06-09 14:52:16.344 | ERROR    | app.scripts.init_app:lifespan:80 - ❌ 应用初始化失败: Authentication required.
+2026-06-09 14:52:16.349 | ERROR    | logging:callHandlers:1737 - Traceback (most recent call last):
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 46, in lifespan
+    await import_modules_async(
+        modules=settings.EVENT_LIST, desc="全局事件", app=app, status=True
+    )
+  File "E:\项目\FastapiAdmin-master\backend\app\utils\common_util.py", line 61, in import_modules_async
+    await getattr(module_obj, module_name)(**kwargs)
+  File "E:\项目\FastapiAdmin-master\backend\app\core\database.py", line 163, in redis_connect
+    if await rd.ping():  # pyright: ignore[reportGeneralTypeIssues]
+       ^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\client.py", line 720, in execute_command
+    conn = self.connection or await pool.get_connection()
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 1198, in get_connection
+    await self.ensure_connection(connection)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 1231, in ensure_connection
+    await connection.connect()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 298, in connect
+    await self.connect_check_health(check_health=True)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 324, in connect_check_health
+    await self.on_connect_check_health(check_health=check_health)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 449, in on_connect_check_health
+    await self.send_command(
+    ...<5 lines>...
+    )
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 567, in send_command
+    await self.send_packed_command(
+        self.pack_command(*args), check_health=kwargs.get("check_health", True)
+    )
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 530, in send_packed_command
+    await self.check_health()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 518, in check_health
+    await self.retry.call_with_retry(self._send_ping, self._ping_failed)
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\retry.py", line 55, in call_with_retry
+    raise error
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\retry.py", line 50, in call_with_retry
+    return await do()
+           ^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 505, in _send_ping
+    if str_if_bytes(await self.read_response()) != "PONG":
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\asyncio\connection.py", line 599, in read_response
+    response = await self._parser.read_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        disable_decoding=disable_decoding
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\_parsers\resp2.py", line 82, in read_response
+    response = await self._read_response(disable_decoding=disable_decoding)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\redis\_parsers\resp2.py", line 102, in _read_response
+    raise error
+redis.exceptions.AuthenticationError: Authentication required.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\starlette\routing.py", line 693, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+               ~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\项目\FastapiAdmin-master\backend\app\scripts\init_app.py", line 81, in lifespan
+    raise SystemExit(1)
+SystemExit: 1
+
+2026-06-09 14:52:16.350 | ERROR    | logging:callHandlers:1737 - Application startup failed. Exiting.
+2026-06-09 14:54:53.128 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /static/swagger/swagger-ui/swagger-ui.css | 状态码: 404 | 错误信息: Not Found | cid=63eaad90
+2026-06-09 14:54:53.129 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /static/swagger/swagger-ui/swagger-ui-bundle.js | 状态码: 404 | 错误信息: Not Found | cid=2c628bfa
+2026-06-09 14:59:23.476 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /static/swagger/swagger-ui/swagger-ui.css | 状态码: 404 | 错误信息: Not Found | cid=64003bb5
+2026-06-09 14:59:23.477 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /static/swagger/swagger-ui/swagger-ui-bundle.js | 状态码: 404 | 错误信息: Not Found | cid=63ba9d27
+2026-06-11 00:44:42.231 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=3935dda6
+2026-06-11 00:44:42.262 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=3cb346b7
+2026-06-11 05:42:42.980 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=9c7d68ae
+2026-06-11 05:42:43.164 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=c825a5f2
+2026-06-11 17:49:25.257 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=720f062f
+2026-06-11 17:49:25.281 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=c8a1d24a
+2026-06-12 08:53:35.085 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=4dfe0188
+2026-06-12 08:53:35.102 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=6d336d5f
+2026-06-12 11:28:10.412 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/menu/tree | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=dc80dc2b
+2026-06-12 11:28:10.436 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=54fe2bd9
+2026-06-12 13:59:56.171 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=a010f624
+2026-06-12 13:59:56.202 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=7709972c
+2026-06-15 11:45:29.906 | ERROR    | app.api.v1.module_system.auth.service:check_captcha_service:604 - 验证码已过期或不存在 | cid=f144520d
+2026-06-15 11:45:29.910 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/login | 错误码: -1 | 错误信息: 验证码已过期 | 详情: None | cid=f144520d
+2026-06-15 13:35:34.810 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=ff2bdf03
+2026-06-15 13:35:34.823 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=3f642334
+2026-06-17 11:34:02.157 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=dc716d6a
+2026-06-17 11:34:02.174 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=9cc98bb9
+2026-06-17 11:34:53.389 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/monitor/resource/upload | cid=e9a1b848
+2026-06-17 11:35:08.367 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/monitor/resource/upload | 状态码: 400 | 错误信息: There was an error parsing the body | cid=e9a1b848
+2026-06-17 11:35:10.361 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/monitor/resource/upload | cid=dc19bd86
+2026-06-17 11:35:25.336 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/monitor/resource/upload | 状态码: 400 | 错误信息: There was an error parsing the body | cid=dc19bd86
+2026-06-17 13:51:11.594 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=2e43990c
+2026-06-17 13:51:11.613 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=2695e3a0
+2026-06-17 14:09:28.764 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=cfe26129
+2026-06-17 14:09:28.891 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-17 14:46:01.484 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=7326a6cd
+2026-06-17 14:46:01.528 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-17 14:46:04.543 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=07bf88df
+2026-06-17 14:46:04.588 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-17 14:46:37.920 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=48e1953f
+2026-06-17 14:46:37.954 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-17 14:46:44.406 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=b3289b5d
+2026-06-17 14:46:44.472 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-17 14:46:49.215 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=cd406302
+2026-06-17 14:46:49.276 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-17 14:47:01.572 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=5de3991f
+2026-06-17 14:47:01.636 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-17 14:47:16.655 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=ecd9ec1a
+2026-06-17 14:47:16.704 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-17 14:47:18.461 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=71538cbd
+2026-06-17 14:47:18.519 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-17 14:52:28.746 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/login | 错误码: -1 | 错误信息: 用户不存在 | 详情: None | cid=27149024
+2026-06-17 14:53:03.658 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/login | 错误码: -1 | 错误信息: 用户不存在 | 详情: None | cid=7f732a5f
+2026-06-17 14:55:24.738 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/role/detail/1 | 错误码: 10401 | 错误信息: 认证失败,请登录后再试 | 详情: None | cid=607f3d50
+2026-06-17 14:55:24.748 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证失败,请登录后再试 | 详情: None | cid=b062744b
+2026-06-17 14:58:26.964 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=5f4879dd
+2026-06-17 14:58:27.028 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-17 15:16:15.572 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=ec81d6f0
+2026-06-17 15:16:15.613 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-17 17:43:34.501 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=07f106e3
+2026-06-17 17:43:34.521 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=013f290a
+2026-06-17 17:57:16.416 | ERROR    | app.plugin.module_bailian.client:call_completion:59 - 百炼接口返回错误: status=500, body={"request_id":"13f47e5c-adb7-9c07-9a44-244adad65b6f","code":"InternalError","message":"{\"nodeName\":\"提取变量\",\"errorInfo\":\"脚本节点代码执行失败动态代码执行异常:'data'\",\"nodeId\":\"Script_qMwh\"}"} | cid=e3bfc61e
+2026-06-17 17:57:16.431 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/chat/ask | 错误码: -1 | 错误信息: 百炼接口错误: {"request_id":"13f47e5c-adb7-9c07-9a44-244adad65b6f","code":"InternalError","message":"{\"nodeName\":\"提取变量\",\"errorInfo\":\"脚本节点代码执行失败动态代码执行异常:'data'\",\"nodeId\":\"Script_qMwh\"}"} | 详情: None | cid=e3bfc61e
+2026-06-17 17:57:56.744 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=3e4bbff3
+2026-06-17 17:57:56.792 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-17 17:59:41.758 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/bailian/record/statistics | 错误码: 10401 | 错误信息: 认证失败,请登录后再试 | 详情: None | cid=04960494
+2026-06-17 18:03:33.255 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=ea0b8aeb
+2026-06-17 18:03:33.306 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-18 08:43:34.374 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=c42893f5
+2026-06-18 08:43:58.581 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=9b3a75d1
+2026-06-18 08:43:58.635 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-18 08:44:45.326 | ERROR    | app.plugin.module_bailian.client:call_completion:53 - 百炼接口请求失败: All connection attempts failed | cid=cdc943e9
+2026-06-18 08:44:45.337 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/chat/ask | 错误码: -1 | 错误信息: 百炼接口请求失败，请检查网络 | 详情: None | cid=cdc943e9
+2026-06-18 09:17:24.388 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/bailian/record/statistics | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=97973c56
+2026-06-18 09:17:24.399 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=4bd98ed4
+2026-06-18 10:10:47.691 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/bailian/app/available | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=99015dd5
+2026-06-18 10:10:47.708 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=fd87dfd5
+2026-06-18 10:11:04.004 | ERROR    | app.plugin.module_bailian.client:call_completion:59 - 百炼接口返回错误: status=500, body={"request_id":"88109055-d835-95fc-9b17-a0b10b82af28","code":"InternalError","message":"{\"nodeName\":\"提取变量\",\"errorInfo\":\"脚本节点代码执行失败动态代码执行异常:'data'\",\"nodeId\":\"Script_qMwh\"}"} | cid=b9056d36
+2026-06-18 10:11:04.014 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/chat/ask | 错误码: -1 | 错误信息: 百炼接口错误: {"request_id":"88109055-d835-95fc-9b17-a0b10b82af28","code":"InternalError","message":"{\"nodeName\":\"提取变量\",\"errorInfo\":\"脚本节点代码执行失败动态代码执行异常:'data'\",\"nodeId\":\"Script_qMwh\"}"} | 详情: None | cid=b9056d36
+2026-06-18 11:28:35.398 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/bailian/app/list | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=ad036c8c
+2026-06-18 11:28:35.421 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=3760e4ce
+2026-06-18 11:29:39.456 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/chat/ask | cid=ee3f516e
+2026-06-18 11:29:54.415 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/bailian/chat/ask | 状态码: 400 | 错误信息: There was an error parsing the body | cid=ee3f516e
+2026-06-18 11:30:07.613 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=4009e9ea
+2026-06-18 11:30:07.660 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-18 11:30:12.583 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=2460f569
+2026-06-18 11:30:12.622 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-18 11:30:13.297 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=5ba523de
+2026-06-18 11:30:13.336 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-18 11:30:26.539 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=0b364449
+2026-06-18 11:30:26.575 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-18 11:31:47.015 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/chat/ask | cid=3c47fdcd
+2026-06-18 11:32:01.968 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/bailian/chat/ask | 状态码: 400 | 错误信息: There was an error parsing the body | cid=3c47fdcd
+2026-06-18 17:46:39.275 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=aa248cab
+2026-06-18 17:46:39.325 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=e2f9789e
+2026-06-18 17:46:54.872 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/bailian/app/available | 错误码: -1 | 错误信息: 列表查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'bailian_app.default_parameters' in 'field list'")
+[SQL: SELECT bailian_app.name, bailian_app.app_id, bailian_app.api_key, bailian_app.access_token, bailian_app.icon, bailian_app.default_parameters, bailian_app.retry_times, bailian_app.request_timeout, bailian_app.stream_enabled, bailian_app.description, bailian_app.id, bailian_app.uuid, bailian_app.status, bailian_app.created_time, bailian_app.updated_time, bailian_app.is_deleted, bailian_app.deleted_time, bailian_app.tenant_id, bailian_app.created_id, bailian_app.updated_id, bailian_app.deleted_id 
+FROM bailian_app 
+WHERE bailian_app.is_deleted = false AND bailian_app.status = %s ORDER BY bailian_app.id ASC]
+[parameters: ('0',)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=b3e76b23
+2026-06-18 17:47:00.741 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/bailian/app/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'bailian_app.default_parameters' in 'field list'")
+[SQL: SELECT bailian_app.name, bailian_app.app_id, bailian_app.api_key, bailian_app.access_token, bailian_app.icon, bailian_app.default_parameters, bailian_app.retry_times, bailian_app.request_timeout, bailian_app.stream_enabled, bailian_app.description, bailian_app.id, bailian_app.uuid, bailian_app.status, bailian_app.created_time, bailian_app.updated_time, bailian_app.is_deleted, bailian_app.deleted_time, bailian_app.tenant_id, bailian_app.created_id, bailian_app.updated_id, bailian_app.deleted_id 
+FROM bailian_app ORDER BY bailian_app.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=f735720b
+2026-06-18 17:47:58.776 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/app/create | 错误码: -1 | 错误信息: 获取查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'bailian_app.default_parameters' in 'field list'")
+[SQL: SELECT bailian_app.name, bailian_app.app_id, bailian_app.api_key, bailian_app.access_token, bailian_app.icon, bailian_app.default_parameters, bailian_app.retry_times, bailian_app.request_timeout, bailian_app.stream_enabled, bailian_app.description, bailian_app.id, bailian_app.uuid, bailian_app.status, bailian_app.created_time, bailian_app.updated_time, bailian_app.is_deleted, bailian_app.deleted_time, bailian_app.tenant_id, bailian_app.created_id, bailian_app.updated_id, bailian_app.deleted_id 
+FROM bailian_app 
+WHERE bailian_app.is_deleted = false AND bailian_app.name = %s]
+[parameters: ('测试',)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=f6cf4aad
+2026-06-18 17:48:05.647 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/app/create | 错误码: -1 | 错误信息: 获取查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'bailian_app.default_parameters' in 'field list'")
+[SQL: SELECT bailian_app.name, bailian_app.app_id, bailian_app.api_key, bailian_app.access_token, bailian_app.icon, bailian_app.default_parameters, bailian_app.retry_times, bailian_app.request_timeout, bailian_app.stream_enabled, bailian_app.description, bailian_app.id, bailian_app.uuid, bailian_app.status, bailian_app.created_time, bailian_app.updated_time, bailian_app.is_deleted, bailian_app.deleted_time, bailian_app.tenant_id, bailian_app.created_id, bailian_app.updated_id, bailian_app.deleted_id 
+FROM bailian_app 
+WHERE bailian_app.is_deleted = false AND bailian_app.name = %s]
+[parameters: ('测试',)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=0e8e49bd
+2026-06-18 17:48:13.066 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/app/create | 错误码: -1 | 错误信息: 获取查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'bailian_app.default_parameters' in 'field list'")
+[SQL: SELECT bailian_app.name, bailian_app.app_id, bailian_app.api_key, bailian_app.access_token, bailian_app.icon, bailian_app.default_parameters, bailian_app.retry_times, bailian_app.request_timeout, bailian_app.stream_enabled, bailian_app.description, bailian_app.id, bailian_app.uuid, bailian_app.status, bailian_app.created_time, bailian_app.updated_time, bailian_app.is_deleted, bailian_app.deleted_time, bailian_app.tenant_id, bailian_app.created_id, bailian_app.updated_id, bailian_app.deleted_id 
+FROM bailian_app 
+WHERE bailian_app.is_deleted = false AND bailian_app.name = %s]
+[parameters: ('测试',)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=52323c77
+2026-06-18 17:48:32.433 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/bailian/app/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'bailian_app.default_parameters' in 'field list'")
+[SQL: SELECT bailian_app.name, bailian_app.app_id, bailian_app.api_key, bailian_app.access_token, bailian_app.icon, bailian_app.default_parameters, bailian_app.retry_times, bailian_app.request_timeout, bailian_app.stream_enabled, bailian_app.description, bailian_app.id, bailian_app.uuid, bailian_app.status, bailian_app.created_time, bailian_app.updated_time, bailian_app.is_deleted, bailian_app.deleted_time, bailian_app.tenant_id, bailian_app.created_id, bailian_app.updated_id, bailian_app.deleted_id 
+FROM bailian_app ORDER BY bailian_app.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=919854b6
+2026-06-18 17:55:36.775 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/bailian/app/available | 错误码: -1 | 错误信息: 列表查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'bailian_app.default_parameters' in 'field list'")
+[SQL: SELECT bailian_app.name, bailian_app.app_id, bailian_app.api_key, bailian_app.access_token, bailian_app.icon, bailian_app.default_parameters, bailian_app.retry_times, bailian_app.request_timeout, bailian_app.stream_enabled, bailian_app.description, bailian_app.id, bailian_app.uuid, bailian_app.status, bailian_app.created_time, bailian_app.updated_time, bailian_app.is_deleted, bailian_app.deleted_time, bailian_app.tenant_id, bailian_app.created_id, bailian_app.updated_id, bailian_app.deleted_id 
+FROM bailian_app 
+WHERE bailian_app.is_deleted = false AND bailian_app.status = %s ORDER BY bailian_app.id ASC]
+[parameters: ('0',)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=ff5bbdd4
+2026-06-18 17:55:41.461 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/bailian/app/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'bailian_app.default_parameters' in 'field list'")
+[SQL: SELECT bailian_app.name, bailian_app.app_id, bailian_app.api_key, bailian_app.access_token, bailian_app.icon, bailian_app.default_parameters, bailian_app.retry_times, bailian_app.request_timeout, bailian_app.stream_enabled, bailian_app.description, bailian_app.id, bailian_app.uuid, bailian_app.status, bailian_app.created_time, bailian_app.updated_time, bailian_app.is_deleted, bailian_app.deleted_time, bailian_app.tenant_id, bailian_app.created_id, bailian_app.updated_id, bailian_app.deleted_id 
+FROM bailian_app ORDER BY bailian_app.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=da761d99
+2026-06-22 08:36:57.291 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=edb18f02
+2026-06-22 08:37:29.516 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 08:37:29.628 | ERROR    | logging:callHandlers:1737 - The garbage collector is trying to clean up non-checked-in connection <AdaptedConnection <asyncmy.connection.Connection object at 0x000001945CE1FC50>>, which will be terminated.  Please ensure that SQLAlchemy pooled connections are returned to the pool explicitly, either by calling ``close()`` or by using appropriate context managers to manage their lifecycle. | cid=8271b0d0
+2026-06-22 08:37:29.630 | ERROR    | logging:callHandlers:1737 - The garbage collector is trying to clean up non-checked-in connection <AdaptedConnection <asyncmy.connection.Connection object at 0x000001945CE9C910>>, which will be terminated.  Please ensure that SQLAlchemy pooled connections are returned to the pool explicitly, either by calling ``close()`` or by using appropriate context managers to manage their lifecycle. | cid=8271b0d0
+2026-06-22 08:37:29.680 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/chat/ask | cid=8271b0d0
+2026-06-22 08:37:44.528 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/bailian/chat/ask | 状态码: 400 | 错误信息: There was an error parsing the body | cid=8271b0d0
+2026-06-22 08:39:43.543 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=46bfb63a
+2026-06-22 08:39:43.607 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 08:39:48.027 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=7f954103
+2026-06-22 08:39:48.067 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 08:42:18.282 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=f9062568
+2026-06-22 08:42:18.323 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 08:43:35.929 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 08:43:36.022 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/chat/ask | cid=e1e3aa00
+2026-06-22 08:43:50.942 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/bailian/chat/ask | 状态码: 400 | 错误信息: There was an error parsing the body | cid=e1e3aa00
+2026-06-22 08:51:06.200 | ERROR    | logging:callHandlers:1737 - Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\starlette\routing.py", line 700, in lifespan
+    await receive()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2026-06-22 08:51:11.277 | ERROR    | logging:callHandlers:1737 - Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\starlette\routing.py", line 700, in lifespan
+    await receive()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2026-06-22 08:54:18.161 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/chat/stream | cid=90d5e5c7
+2026-06-22 08:55:34.074 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/bailian/chat/stream | 状态码: 400 | 错误信息: There was an error parsing the body | cid=90d5e5c7
+2026-06-22 08:55:53.850 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/chat/stream | cid=df0a69b6
+2026-06-22 08:56:48.319 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/bailian/chat/stream | 状态码: 400 | 错误信息: There was an error parsing the body | cid=df0a69b6
+2026-06-22 08:56:56.636 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=e08179c5
+2026-06-22 08:56:56.821 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 08:57:03.045 | ERROR    | app.core.tenant_middleware:dispatch:171 - 租户中间件处理异常: path=/api/v1/bailian/chat/stream | cid=630f770e
+2026-06-22 10:32:18.857 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/bailian/chat/stream | 状态码: 400 | 错误信息: There was an error parsing the body | cid=630f770e
+2026-06-22 10:32:28.166 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=eb505993
+2026-06-22 10:32:28.182 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=3d86541c
+2026-06-22 10:33:00.050 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/chat/stream | cid=49a15030
+2026-06-22 10:33:00.278 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 10:33:15.344 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/chat/stream | cid=cb9679d6
+2026-06-22 10:33:15.535 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 10:33:15.963 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/chat/ask | cid=e002ce22
+2026-06-22 10:33:15.991 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 10:36:10.848 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/chat/stream | cid=81f13629
+2026-06-22 10:36:11.034 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 10:36:50.596 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/chat/stream | cid=c6239ede
+2026-06-22 10:36:50.766 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 10:36:51.158 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/chat/ask | cid=e40667f8
+2026-06-22 10:36:51.183 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 11:00:46.477 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/chat/ask | cid=3b897cad
+2026-06-22 11:00:46.509 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 11:06:29.852 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/chat/ask | cid=29315c73
+2026-06-22 11:06:29.885 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 11:16:36.299 | ERROR    | app.plugin.module_bailian.client:call_completion:178 - 百炼接口返回错误: status=500, body={"request_id": "b6558298-3a5c-936f-b38b-58c6a2b2da34", "code": "InternalError", "message": "{\"nodeName\":\"提取变量\",\"errorInfo\":\"脚本节点代码执行失败动态代码执行异常:'data'\",\"nodeId\":\"Script_qMwh\"}"} | cid=b1196b97
+2026-06-22 11:16:36.306 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/chat/ask | 错误码: -1 | 错误信息: 百炼接口错误: {"request_id": "b6558298-3a5c-936f-b38b-58c6a2b2da34", "code": "InternalError", "message": "{\"nodeName\":\"提取变量\",\"errorInfo\":\"脚本节点代码执行失败动态代码执行异常:'data'\",\"nodeId\":\"Script_qMwh\"}"} | 详情: None | cid=b1196b97
+2026-06-22 11:18:55.416 | ERROR    | app.plugin.module_bailian.client:_post_with_retry:140 - 百炼接口请求失败: type=ConnectError | cid=9693052f
+2026-06-22 11:18:55.424 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/chat/ask | 错误码: -1 | 错误信息: 百炼接口请求失败，请检查网络 | 详情: None | cid=9693052f
+2026-06-22 11:56:07.022 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=a035998b
+2026-06-22 11:56:07.051 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=7f5b4466
+2026-06-22 13:39:27.125 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=c29ef223
+2026-06-22 13:39:27.154 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=f2a0c268
+2026-06-22 13:43:08.479 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=fcead8a7
+2026-06-22 13:43:08.518 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 14:00:00.253 | ERROR    | logging:callHandlers:1737 - Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\starlette\routing.py", line 700, in lifespan
+    await receive()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2026-06-22 14:00:24.300 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=e68ab324
+2026-06-22 14:00:24.334 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 14:00:49.086 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=248cc315
+2026-06-22 14:00:49.111 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 14:00:52.282 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=d5db69ac
+2026-06-22 14:00:52.304 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 14:00:53.320 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=d12888e8
+2026-06-22 14:00:53.342 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 14:00:54.100 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=23e48b35
+2026-06-22 14:00:54.122 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 15:19:52.401 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/bailian/record/statistics | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=793eb699
+2026-06-22 15:19:52.415 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=560cb712
+2026-06-22 15:20:07.731 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=3e5987a4
+2026-06-22 15:20:07.759 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 15:26:12.435 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=a89a664a
+2026-06-22 15:26:12.463 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 15:34:15.024 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=be066e43
+2026-06-22 15:34:15.054 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 15:34:50.830 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=a6aa04ad
+2026-06-22 15:34:50.853 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-22 15:42:35.401 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=c822b367
+2026-06-22 15:42:35.433 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-23 09:33:08.707 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=bfc2e366
+2026-06-23 09:33:08.721 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=582c8a56
+2026-06-23 09:33:42.357 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=c83fb484
+2026-06-23 09:33:42.612 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-23 09:33:56.735 | ERROR    | app.plugin.module_bailian.client:_post_with_retry:145 - 百炼接口请求失败: type=ConnectError | cid=3e128b1f
+2026-06-23 09:33:56.749 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/chat/ask | 错误码: -1 | 错误信息: 百炼接口请求失败，请检查网络 | 详情: None | cid=3e128b1f
+2026-06-23 09:34:15.312 | ERROR    | app.plugin.module_bailian.client:_post_with_retry:145 - 百炼接口请求失败: type=ConnectError | cid=7197e844
+2026-06-23 09:34:15.323 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/chat/ask | 错误码: -1 | 错误信息: 百炼接口请求失败，请检查网络 | 详情: None | cid=7197e844
+2026-06-23 09:34:44.714 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=ba2c143c
+2026-06-23 09:34:44.737 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-23 09:38:02.286 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/task/workflow/definition/list | 状态码: 404 | 错误信息: Not Found | cid=b14cae64
+2026-06-23 09:38:49.839 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=8f86f94d
+2026-06-23 09:38:49.867 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-23 10:36:51.980 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/bailian/record/statistics | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=33e6c305
+2026-06-23 10:36:52.001 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=7d29e4a8
+2026-06-23 10:37:00.667 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=c912ff3f
+2026-06-23 10:37:00.694 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-23 13:39:08.082 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=f8fc1840
+2026-06-23 13:39:08.106 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=4882e3f2
+2026-06-23 13:45:48.512 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/bailian/record/statistics | 错误码: 10401 | 错误信息: 认证失败,请登录后再试 | 详情: None | cid=32d95938
+2026-06-27 16:53:12.073 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=a20c67d8
+2026-06-27 16:53:12.097 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=8a23221c
+2026-06-27 16:53:50.613 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=b8a9cf54
+2026-06-27 16:53:50.894 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-27 16:59:20.767 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=43edf7ae
+2026-06-27 16:59:20.796 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-30 15:03:41.214 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=e72fa8aa
+2026-06-30 15:03:41.230 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=0b1a3d67
+2026-06-30 16:03:57.502 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=e900c15b
+2026-06-30 16:03:57.827 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-06-30 17:32:12.614 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=10dbc82c
+2026-06-30 17:32:12.634 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=44c3a46a
+2026-06-30 17:37:12.115 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=3b3e618a
+2026-06-30 17:37:12.140 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-07-01 09:25:36.798 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=e7d11d9d
+2026-07-01 15:18:30.541 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=3adba169
+2026-07-01 15:18:30.563 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=41b0fbfa
+2026-07-02 16:04:12.520 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=1fa90306
+2026-07-02 16:04:12.535 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=f9c0ad44
+2026-07-02 16:04:55.886 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=7ee90b61
+2026-07-02 16:04:56.104 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-07-02 16:04:57.897 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=6854d3af
+2026-07-02 16:04:57.919 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-07-02 16:05:13.613 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=9bd82401
+2026-07-02 16:05:13.649 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-07-02 16:05:48.162 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/record/statistics | cid=fd242e9c
+2026-07-02 16:05:48.183 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-07-02 16:10:54.254 | ERROR    | app.plugin.module_bailian.client:_post_with_retry:145 - 百炼接口请求失败: type=ConnectError | cid=f8535624
+2026-07-02 16:10:54.263 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/chat/ask | 错误码: -1 | 错误信息: 百炼接口请求失败，请检查网络 | 详情: None | cid=f8535624
+2026-07-02 16:11:02.240 | ERROR    | app.plugin.module_bailian.client:_post_with_retry:145 - 百炼接口请求失败: type=ConnectError | cid=2e04472b
+2026-07-02 16:11:02.247 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/chat/ask | 错误码: -1 | 错误信息: 百炼接口请求失败，请检查网络 | 详情: None | cid=2e04472b
+2026-07-02 16:11:21.698 | ERROR    | app.plugin.module_bailian.client:_post_with_retry:145 - 百炼接口请求失败: type=ConnectError | cid=635ff45f
+2026-07-02 16:11:21.708 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/chat/ask | 错误码: -1 | 错误信息: 百炼接口请求失败，请检查网络 | 详情: None | cid=635ff45f
+2026-07-02 16:31:28.203 | ERROR    | app.plugin.module_bailian.client:call_completion:190 - 百炼接口返回错误: status=500, body={"request_id": "02aedcdf-ef0b-94d1-a7de-eee3ca7ce8cc", "code": "InternalError", "message": "{\"nodeName\":\"提取变量\",\"errorInfo\":\"脚本节点代码执行失败动态代码执行异常:'data'\",\"nodeId\":\"Script_qMwh\"}"} | cid=5265df97
+2026-07-02 16:31:28.224 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/chat/ask | 错误码: -1 | 错误信息: 百炼接口错误: {"request_id": "02aedcdf-ef0b-94d1-a7de-eee3ca7ce8cc", "code": "InternalError", "message": "{\"nodeName\":\"提取变量\",\"errorInfo\":\"脚本节点代码执行失败动态代码执行异常:'data'\",\"nodeId\":\"Script_qMwh\"}"} | 详情: None | cid=5265df97
+2026-07-02 16:31:51.932 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] DELETE /api/v1/bailian/app/delete | 错误码: -1 | 错误信息: 删除失败，ID为1的数据不存在 | 详情: None | cid=0d4098bd
+2026-07-02 16:33:13.740 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] DELETE /api/v1/bailian/app/delete | 错误码: -1 | 错误信息: 删除失败，ID为1的数据不存在 | 详情: None | cid=770776d8
+2026-07-02 17:09:58.185 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] DELETE /api/v1/bailian/app/delete | 错误码: -1 | 错误信息: 删除失败，ID为1的数据不存在 | 详情: None | cid=9de72d64
+2026-07-02 17:13:15.835 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] DELETE /api/v1/bailian/app/delete | 错误码: -1 | 错误信息: 删除失败，ID为1的数据不存在 | 详情: None | cid=6ccecd68
+2026-07-02 17:14:19.391 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] DELETE /api/v1/bailian/app/delete | 错误码: -1 | 错误信息: 删除失败，ID为1的数据不存在 | 详情: None | cid=92a5b241
+2026-07-02 17:14:54.636 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] DELETE /api/v1/bailian/app/delete | 错误码: -1 | 错误信息: 删除失败，ID为1的数据不存在 | 详情: None | cid=4d422be2
+2026-07-02 17:15:34.384 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] DELETE /api/v1/bailian/app/delete | 错误码: -1 | 错误信息: 删除失败，ID为1的数据不存在 | 详情: None | cid=25183dfd
+2026-07-02 17:19:30.683 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] DELETE /api/v1/bailian/app/delete | 错误码: -1 | 错误信息: 删除失败，ID为1的数据不存在或已删除 | 详情: None | cid=bac4e7a2
+2026-07-02 17:23:39.606 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] DELETE /api/v1/bailian/app/delete | 错误码: -1 | 错误信息: 删除失败，ID为1的数据不存在或已删除 | 详情: None | cid=afc75463
+2026-07-03 10:06:54.186 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=1f432d9e
+2026-07-03 10:06:54.201 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=47646b7c
+2026-07-03 10:40:03.649 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/bailian/app/available | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=3cf7444c
+2026-07-03 10:40:03.662 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=457bd035
+2026-07-03 11:29:20.894 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/param/detail/3 | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=888fb49c
+2026-07-03 11:29:21.142 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=0c11808a
+2026-07-03 12:31:36.731 | ERROR    | app.core.exceptions:ValidationExceptionHandler:137 - [参数验证异常] POST /api/v1/bailian/open/ask | 错误信息: Input should be a valid dictionary | 原始错误: [{'type': 'dict_type', 'loc': ('body', 'biz_params'), 'msg': 'Input should be a valid dictionary', 'input': ''}] | cid=69d3146c
+2026-07-03 12:34:41.622 | ERROR    | app.plugin.module_bailian.client:_post_with_retry:145 - 百炼接口请求失败: type=ConnectError | cid=495b8012
+2026-07-03 12:34:41.653 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/chat/ask | 错误码: -1 | 错误信息: 百炼接口请求失败，请检查网络 | 详情: None | cid=495b8012
+2026-07-03 12:44:08.346 | ERROR    | logging:callHandlers:1737 - Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\starlette\routing.py", line 700, in lifespan
+    await receive()
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yumr\.conda\envs\fastapi\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2026-07-03 13:37:22.159 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=f461c2ee
+2026-07-03 13:37:22.174 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=6cf26371
+2026-07-03 13:43:54.336 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/open/ask | 错误码: 10401 | 错误信息: 无效的调用令牌 | 详情: None | cid=26266497
+2026-07-03 13:44:32.333 | ERROR    | app.core.exceptions:ValidationExceptionHandler:137 - [参数验证异常] POST /api/v1/bailian/open/ask | 错误信息: Input should be a valid dictionary | 原始错误: [{'type': 'dict_type', 'loc': ('body', 'biz_params'), 'msg': 'Input should be a valid dictionary', 'input': ''}] | cid=52795fb9
+2026-07-03 14:20:51.192 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-07-03 14:21:37.078 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-07-03 14:21:40.354 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-07-03 14:22:01.483 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/app/available | cid=21c36d75
+2026-07-03 14:22:01.935 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-07-03 14:22:10.618 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/app/available | cid=8cbca103
+2026-07-03 14:22:11.022 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-07-03 14:22:22.479 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/bailian/app/available | cid=9bf011a6
+2026-07-03 14:22:22.863 | ERROR    | logging:callHandlers:1737 - Exception in ASGI application
+
+2026-07-03 15:25:17.270 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/bailian/record/list | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=c3ef955b
+2026-07-03 15:25:17.521 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=6d0736d8
+2026-07-07 09:51:26.514 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=b577eaf3
+2026-07-07 09:51:26.528 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=81b77dd9
+2026-07-07 13:49:21.869 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=021c89c8
+2026-07-07 13:49:21.894 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=b7c535ed
+2026-07-07 13:52:04.842 | ERROR    | app.api.v1.module_system.auth.service:check_captcha_service:604 - 验证码已过期或不存在 | cid=ee6cfcb5
+2026-07-07 13:52:04.844 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/login | 错误码: -1 | 错误信息: 验证码已过期 | 详情: None | cid=ee6cfcb5
+2026-07-07 16:11:37.839 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/bailian/app/available | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=334f29a8
+2026-07-07 16:11:37.853 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=889a60c3
+2026-07-09 09:01:58.205 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=fae4ef6b
+2026-07-09 09:01:58.219 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=69716fca
+2026-07-09 09:03:05.009 | ERROR    | app.api.v1.module_system.auth.service:check_captcha_service:604 - 验证码已过期或不存在 | cid=62c0d072
+2026-07-09 09:03:05.010 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/login | 错误码: -1 | 错误信息: 验证码已过期 | 详情: None | cid=62c0d072
+2026-07-09 10:23:34.539 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/bailian/chat/ask | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=3d659f8e
+2026-07-09 10:23:34.765 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=e045eec4
+2026-07-09 11:02:31.448 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/bailian/app/list | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=8bff9048
+2026-07-09 11:02:31.472 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=b6fe6fc4
+2026-07-15 16:31:52.723 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=943eff16
+2026-07-15 16:31:52.736 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=77414faf
+2026-07-17 08:58:16.566 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=0842a061
+2026-07-17 08:58:16.583 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=83cbc32b
+2026-07-30 14:37:37.474 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 无效认证,请重新登录 | 详情: None | cid=79ddb6e5
+2026-07-30 14:37:37.593 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 无效认证,请重新登录 | 详情: None | cid=245d6f5c
+2026-07-30 15:23:08.428 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=de644211
+2026-07-30 15:23:08.453 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=17c6eb7c
+2026-07-30 15:35:35.848 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/login | 错误码: -1 | 错误信息: 验证码不能为空 | 详情: None | cid=cb872045
+2026-07-30 15:41:48.752 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET / | 状态码: 404 | 错误信息: Not Found | cid=c430db59
+2026-07-30 15:41:48.831 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /favicon.ico | 状态码: 404 | 错误信息: Not Found | cid=bf6f9a02
+2026-07-30 15:59:01.992 | ERROR    | app.core.ap_scheduler:_update_scheduler_status:490 - 更新调度器状态失败: (pymysql.err.OperationalError) (1049, "Unknown database 'testdb'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-07-30 15:59:09.538 | ERROR    | app.scripts.initialize:__init_create_table:57 - ❌️ 数据库表结构初始化失败: (asyncmy.errors.OperationalError) (1049, "Unknown database 'testdb'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-07-30 15:59:09.539 | ERROR    | app.scripts.init_app:lifespan:80 - ❌ 应用初始化失败: (asyncmy.errors.OperationalError) (1049, "Unknown database 'testdb'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-07-30 16:00:39.350 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/config/list | cid=4cf63921
+2026-07-30 16:00:41.821 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/log/list | cid=5d492200
+2026-07-30 16:00:42.611 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/config/list | cid=bd4c47a3
+2026-07-30 16:00:43.381 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/log/list | cid=0261d03d
+2026-07-30 16:00:44.042 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/config/list | cid=96b695d1
+2026-07-30 16:00:44.757 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/log/list | cid=292dcc0a
+2026-07-30 16:00:45.412 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/config/list | cid=571d8c2c
+2026-07-30 16:01:03.687 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/config/list | cid=a3f1d088
+2026-07-30 16:01:24.782 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/config/create | cid=1ab2a48e
+2026-07-30 16:01:25.853 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/config/create | cid=7f0c2db0
+2026-07-30 16:01:26.273 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/config/create | cid=986a154c
+2026-07-30 16:01:33.684 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/log/list | cid=a4773e98
+2026-07-30 16:01:34.734 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/config/list | cid=657227ca
+2026-07-30 16:05:19.763 | ERROR    | app.core.ap_scheduler:scheduler_event_listener:133 - 处理任务执行事件失败: "'config_key_1'"
+2026-07-30 16:06:06.775 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/config/list | cid=71ec0b3f
+2026-07-30 16:06:21.101 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/config/list | cid=41556c1e
+2026-07-30 16:08:19.249 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/config/list | cid=f959f744
+2026-07-30 16:08:51.601 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/config/list | cid=3fce7873
+2026-07-30 16:21:22.983 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.headers' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=57d8f277
+2026-07-30 16:21:25.657 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.headers' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=62224b55
+2026-07-30 16:21:37.663 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.headers' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=a0e2ab70
+2026-07-30 16:22:00.782 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.headers' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=bb900fee
+2026-07-30 16:23:38.501 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.headers' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=41d43543
+2026-07-30 16:27:25.826 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.headers' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=47f7da89
+2026-07-30 16:31:39.736 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.headers' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=755bf9f8
+2026-07-30 16:39:35.613 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/config/delete | cid=602a0b8a
+2026-07-30 16:47:06.636 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.request_body' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.request_body, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=2784453d
+2026-07-30 16:48:27.882 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.request_body' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.request_body, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=fa25aa42
+2026-07-30 16:48:42.066 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.request_body' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.request_body, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=b30e0fa1
+2026-07-30 16:50:23.832 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.request_body' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.request_body, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=51fa529a
+2026-07-30 16:50:58.789 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.request_body' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.request_body, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=e56e2d59
+2026-07-30 16:51:56.647 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.request_body' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.request_body, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=3539e16b
+2026-07-30 16:52:58.634 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.request_body' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.request_body, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=fb9b7680
+2026-07-30 16:53:10.433 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.request_body' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.request_body, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=0e95e05b
+2026-07-30 16:53:34.918 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.request_body' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.request_body, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=58b8ef35
+2026-07-30 16:54:02.152 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.request_body' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.request_body, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=716cc689
+2026-07-30 16:55:48.576 | ERROR    | app.core.ap_scheduler:scheduler_event_listener:133 - 处理任务执行事件失败: "'config_key_1'"
+2026-07-30 17:05:39.567 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/relay/1 | 状态码: 404 | 错误信息: Not Found | cid=5f857731
+2026-07-30 17:06:10.028 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/relay/1 | 状态码: 404 | 错误信息: Not Found | cid=d4e14b9f
+2026-07-30 17:06:10.801 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/relay/1 | 状态码: 404 | 错误信息: Not Found | cid=9c9b8db5
+2026-07-30 17:06:11.723 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/relay/1 | 状态码: 404 | 错误信息: Not Found | cid=168fb51c
+2026-07-30 17:06:12.147 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/relay/1 | 状态码: 404 | 错误信息: Not Found | cid=40001783
+2026-07-30 17:06:13.795 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/relay/1 | 状态码: 404 | 错误信息: Not Found | cid=108ec593
+2026-07-30 17:06:15.482 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/relay/1 | 状态码: 404 | 错误信息: Not Found | cid=64050ab2
+2026-07-30 17:08:32.453 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/relay/1 | 状态码: 404 | 错误信息: Not Found | cid=f9ee346a
+2026-07-30 17:08:32.495 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /favicon.ico | 状态码: 404 | 错误信息: Not Found | cid=2531c685
+2026-07-30 17:15:19.564 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/config/delete | cid=949ab476
+2026-07-30 17:16:25.242 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/config/delete | cid=0dda2226
+2026-07-30 17:19:39.568 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/relay/2 | 状态码: 404 | 错误信息: Not Found | cid=6e56a45f
+2026-07-30 17:19:40.282 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/relay/2 | 状态码: 404 | 错误信息: Not Found | cid=a3763f02
+2026-07-30 17:19:40.645 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/relay/2 | 状态码: 404 | 错误信息: Not Found | cid=75c41752
+2026-07-30 17:19:41.376 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/relay/2 | 状态码: 404 | 错误信息: Not Found | cid=13418441
+2026-07-30 17:20:08.365 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/relay/cs | 状态码: 404 | 错误信息: Not Found | cid=45764c52
+2026-07-30 17:20:34.224 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/relay/cs | 状态码: 404 | 错误信息: Not Found | cid=31b5cc58
+2026-07-30 17:20:34.854 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/relay/cs | 状态码: 404 | 错误信息: Not Found | cid=49943933
+2026-07-30 17:20:35.229 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/relay/cs | 状态码: 404 | 错误信息: Not Found | cid=1e3cbef9
+2026-07-30 17:22:45.574 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/relay/2 | 状态码: 404 | 错误信息: Not Found | cid=1eac705e
+2026-07-30 17:22:47.976 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/relay/2 | 状态码: 404 | 错误信息: Not Found | cid=317cefb4
+2026-07-30 17:22:48.516 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/relay/2 | 状态码: 404 | 错误信息: Not Found | cid=2039f0c1
+2026-07-30 17:22:49.162 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/relay/2 | 状态码: 404 | 错误信息: Not Found | cid=96ab0882
+2026-07-30 17:24:29.292 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/relay/3 | 状态码: 404 | 错误信息: Not Found | cid=28e6edba
+2026-07-30 17:26:13.414 | ERROR    | app.core.exceptions:ValueExceptionHandler:224 - [值异常] GET /api/v1/relay/proxy/3 | 错误信息: 1 validation error for AuthSchema
+db
+  Field required [type=missing, input_value={'user_id': 0, 'tenant_id...: [], 'permissions': []}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing | cid=3e06fae3
+2026-07-30 17:26:19.423 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/relay/proxy/3 | 状态码: 404 | 错误信息: Not Found | cid=90cbcb43
+2026-07-30 17:26:22.359 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/relay/proxy/3 | 状态码: 404 | 错误信息: Not Found | cid=b5fc8ae5
+2026-07-30 17:26:23.171 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /api/v1/relay/proxy/3 | 状态码: 404 | 错误信息: Not Found | cid=352a8f65
+2026-07-30 17:26:26.253 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] POST /api/v1/relay/proxy/3 | 状态码: 404 | 错误信息: Not Found | cid=efc509fb
+2026-07-30 17:27:55.861 | ERROR    | app.core.exceptions:ValueExceptionHandler:224 - [值异常] POST /api/v1/relay/4 | 错误信息: 1 validation error for AuthSchema
+db
+  Field required [type=missing, input_value={'user_id': 0, 'tenant_id...: [], 'permissions': []}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/missing | cid=292ee525
+2026-07-31 08:36:07.675 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=8682e055
+2026-07-31 08:36:37.115 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/cs | cid=598b473d
+2026-07-31 08:37:01.559 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/123 | cid=97d0ee31
+2026-07-31 08:37:02.478 | ERROR    | app.core.tenant_middleware:dispatch:170 - 租户中间件处理异常: path=/api/v1/relay/123 | cid=f22be27e
+2026-07-31 08:54:19.535 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已过期,请重新登录 | 详情: None | cid=318f1e88
+2026-07-31 09:17:50.066 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/relay/config/list | 错误码: -1 | 错误信息: 分页查询失败: (asyncmy.errors.OperationalError) (1054, "Unknown column 'relay_config.access_token' in 'field list'")
+[SQL: SELECT relay_config.name, relay_config.code, relay_config.target_url, relay_config.relay_path, relay_config.headers, relay_config.request_body, relay_config.method, relay_config.status, relay_config.timeout, relay_config.log_enabled, relay_config.access_token, relay_config.token_enabled, relay_config.description, relay_config.id, relay_config.uuid, relay_config.created_time, relay_config.updated_time, relay_config.is_deleted, relay_config.deleted_time, relay_config.tenant_id 
+FROM relay_config 
+WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC 
+ LIMIT %s, %s]
+[parameters: (0, 10)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=91575382
+2026-07-31 09:19:03.988 | ERROR    | app.core.ap_scheduler:_update_scheduler_status:490 - 更新调度器状态失败: (pymysql.err.OperationalError) (1049, "Unknown database 'testdb'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)

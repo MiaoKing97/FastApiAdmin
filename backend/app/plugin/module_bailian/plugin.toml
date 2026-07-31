@@ -1,0 +1,8 @@
+# 见 docs/PLUGIN_ARCHITECTURE.md
+
+name = "bailian"
+title = "百炼问答中转"
+version = "1.0.0"
+description = "阿里云百炼应用配置、问答中转、记录与统计；路由由 module_bailian/**/controller 动态注册。"
+optional = true
+tags = ["bailian", "qa", "relay"]
