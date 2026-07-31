@@ -2002,3 +2002,6 @@ WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC
 (Background on this error at: https://sqlalche.me/e/20/e3q8) | 详情: None | cid=91575382
 2026-07-31 09:19:03.988 | ERROR    | app.core.ap_scheduler:_update_scheduler_status:490 - 更新调度器状态失败: (pymysql.err.OperationalError) (1049, "Unknown database 'testdb'")
 (Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-07-31 15:57:43.626 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /favicon.ico | 状态码: 404 | 错误信息: Not Found | cid=a44d981d
+2026-07-31 15:57:50.034 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=432610ea
+2026-07-31 15:57:50.051 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=d4109e3a

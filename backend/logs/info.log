@@ -934,3 +934,23 @@ WHERE relay_config.is_deleted = false ORDER BY relay_config.updated_time DESC
 2026-07-31 10:15:41.811 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 194.88ms
 2026-07-31 10:15:47.692 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/relay/123
 2026-07-31 10:15:47.698 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 401, 响应内容长度: 0, 处理时间: 6.01ms
+2026-07-31 15:57:43.534 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /
+2026-07-31 15:57:43.549 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET / | 状态码: 404 | 错误信息: Not Found | cid=dac84e15
+2026-07-31 15:57:43.565 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 404, 响应内容长度: 0, 处理时间: 31.68ms
+2026-07-31 15:57:43.624 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /favicon.ico
+2026-07-31 15:57:43.626 | ERROR    | app.core.exceptions:HttpExceptionHandler:102 - [HTTP异常] GET /favicon.ico | 状态码: 404 | 错误信息: Not Found | cid=a44d981d
+2026-07-31 15:57:43.627 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 404, 响应内容长度: 0, 处理时间: 3.0ms
+2026-07-31 15:57:50.025 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/user/current/info
+2026-07-31 15:57:50.034 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] GET /api/v1/system/user/current/info | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=432610ea
+2026-07-31 15:57:50.035 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 401, 响应内容长度: 0, 处理时间: 12.0ms
+2026-07-31 15:57:50.040 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: POST,请求路径: /api/v1/system/auth/token/refresh
+2026-07-31 15:57:50.051 | ERROR    | app.core.exceptions:CustomExceptionHandler:80 - [自定义异常] POST /api/v1/system/auth/token/refresh | 错误码: 10401 | 错误信息: 认证已失效 | 详情: None | cid=d4109e3a
+2026-07-31 15:57:50.053 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 401, 响应内容长度: 0, 处理时间: 12.0ms
+2026-07-31 15:57:51.297 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/auth/captcha/get
+2026-07-31 15:57:51.334 | INFO     | app.api.v1.module_system.auth.service:get_captcha_service:571 - 生成验证码成功,验证码:12 | cid=54f1c836
+2026-07-31 15:57:51.335 | INFO     | app.api.v1.module_system.auth.controller:get_captcha_for_login_controller:145 - 获取验证码成功 | cid=54f1c836
+2026-07-31 15:57:51.335 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 37.92ms
+2026-07-31 15:57:51.338 | INFO     | app.core.middlewares:dispatch:109 - 请求来源: 127.0.0.1,请求方法: GET,请求路径: /api/v1/system/auth/captcha/get
+2026-07-31 15:57:51.343 | INFO     | app.api.v1.module_system.auth.service:get_captcha_service:571 - 生成验证码成功,验证码:22 | cid=de32625c
+2026-07-31 15:57:51.343 | INFO     | app.api.v1.module_system.auth.controller:get_captcha_for_login_controller:145 - 获取验证码成功 | cid=de32625c
+2026-07-31 15:57:51.344 | INFO     | app.core.middlewares:dispatch:197 - 响应状态: 200, 响应内容长度: 0, 处理时间: 6.0ms
